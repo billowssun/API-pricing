@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T07:51:09.975Z",
-  "checkedAt": "2026-11-28T07:51:09.975Z",
+  "updated": "2026-11-28T20:05:39.099Z",
+  "checkedAt": "2026-11-28T20:05:39.099Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-11-28T07:51:08.883Z"
+      "lastSeen": "2026-11-28T20:05:38.489Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,15 +12,15 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-11-28T07:51:08.883Z"
+      "lastSeen": "2026-11-28T20:05:38.489Z"
     }
   },
   "tiers": {
     "text": {
       "google|": [
         "gemini neon",
-        "gemini carbon",
         "gemini flash",
+        "gemini carbon",
         "gemini argon",
         "gemini flash lite",
         "gemini hydrogen"
@@ -55,7 +55,6 @@
       "mistralai|": [
         "mistral large",
         "mistral medium",
-        "mistral small",
         "pixtral large"
       ],
       "qwen|": [
@@ -90,8 +89,7 @@
     },
     "image": {
       "recraft|": [
-        "recraft flash",
-        "recraft"
+        "recraft flash"
       ],
       "tencent|": [],
       "bytedance-seed|": [
@@ -113,8 +111,7 @@
         "qwen image"
       ],
       "black-forest-labs|": [
-        "flux image klein",
-        "flux pro"
+        "flux image klein"
       ],
       "google|": [
         "nano banana",
@@ -187,8 +184,8 @@
         "s pro"
       ],
       "elevenlabs|tts": [
-        "eleven",
-        "eleven flash"
+        "eleven flash",
+        "eleven"
       ],
       "elevenlabs|stt": [
         "scribe"
@@ -318,17 +315,6 @@
       "cached": null,
       "context": 262144,
       "created": 1777570439
-    },
-    {
-      "category": "text",
-      "id": "mistralai/mistral-small-2603",
-      "name": "Mistral Small 4",
-      "provider": "Mistral",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
-      "context": 262144,
-      "created": 1773695685
     },
     {
       "category": "text",
@@ -610,9 +596,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0075,
       "context": 1048576,
       "created": 1792379569
     },
@@ -732,14 +718,6 @@
     },
     {
       "category": "image",
-      "id": "recraft/recraft-v4.1",
-      "name": "Recraft V4.1",
-      "provider": "Recraft",
-      "perImage": 0.035,
-      "created": 1778707381
-    },
-    {
-      "category": "image",
       "id": "bytedance-seed/seedream-5-5",
       "name": "Seedream 5.5",
       "provider": "字节跳动",
@@ -830,14 +808,6 @@
       "provider": "FLUX",
       "perImage": 0.008,
       "created": 1792083863
-    },
-    {
-      "category": "image",
-      "id": "black-forest-labs/flux.2-pro",
-      "name": "FLUX.2 Pro",
-      "provider": "FLUX",
-      "perImage": 0.0306,
-      "created": 1764030274
     },
     {
       "category": "image",
