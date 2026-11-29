@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T07:29:15.628Z",
-  "checkedAt": "2026-11-29T07:29:15.628Z",
+  "updated": "2026-11-29T20:33:17.262Z",
+  "checkedAt": "2026-11-29T20:33:17.262Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-11-29T07:29:15.017Z"
+      "lastSeen": "2026-11-29T20:33:16.731Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-11-29T07:29:15.017Z"
+      "lastSeen": "2026-11-29T20:33:16.731Z"
     }
   },
   "tiers": {
@@ -184,8 +184,8 @@
         "s pro"
       ],
       "elevenlabs|tts": [
-        "eleven flash",
-        "eleven"
+        "eleven",
+        "eleven flash"
       ],
       "elevenlabs|stt": [
         "scribe"
@@ -596,9 +596,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0075,
       "context": 1048576,
       "created": 1792379569
     },
