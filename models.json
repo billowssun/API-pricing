@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T20:05:39.099Z",
-  "checkedAt": "2026-11-28T20:05:39.099Z",
+  "updated": "2026-11-29T07:29:15.628Z",
+  "checkedAt": "2026-11-29T07:29:15.628Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-11-28T20:05:38.489Z"
+      "lastSeen": "2026-11-29T07:29:15.017Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-11-28T20:05:38.489Z"
+      "lastSeen": "2026-11-29T07:29:15.017Z"
     }
   },
   "tiers": {
@@ -173,8 +173,8 @@
         "voxtral tts"
       ],
       "mistralai|stt": [
-        "voxtral small transcribe",
-        "voxtral mini transcribe"
+        "voxtral mini transcribe",
+        "voxtral small transcribe"
       ],
       "assemblyai|stt": [
         "universal pro"
@@ -574,9 +574,9 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "provider": "Kimi",
-      "input": 0.2403,
-      "output": 8.4023,
-      "cached": 0.2,
+      "input": 0.253,
+      "output": 8.8,
+      "cached": 0.18,
       "context": 1048576,
       "created": 1792778188
     },
@@ -596,9 +596,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.075,
-      "output": 0.3,
-      "cached": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
       "context": 1048576,
       "created": 1792379569
     },
