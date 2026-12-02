@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T02:06:58.478Z",
-  "checkedAt": "2026-12-01T02:06:58.478Z",
+  "updated": "2026-12-02T02:34:39.932Z",
+  "checkedAt": "2026-12-02T02:34:39.932Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-01T02:06:58.008Z"
+      "lastSeen": "2026-12-02T02:34:39.170Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,28 +12,28 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-01T02:06:58.008Z"
+      "lastSeen": "2026-12-02T02:34:39.170Z"
     }
   },
   "tiers": {
     "text": {
       "google|": [
         "gemini neon",
-        "gemini flash",
         "gemini carbon",
-        "gemini flash lite",
+        "gemini flash",
         "gemini argon",
+        "gemini flash lite",
         "gemini hydrogen"
       ],
       "anthropic|": [
         "claude opus",
         "claude sonnet",
-        "claude haiku",
-        "claude fable"
+        "claude fable",
+        "claude haiku"
       ],
       "z-ai|": [
-        "glm",
-        "glm flash"
+        "glm flash",
+        "glm"
       ],
       "openai|": [
         "gpt luna",
@@ -214,7 +214,8 @@
         "gemini pro tts"
       ],
       "microsoft|stt": [
-        "mai transcribe"
+        "mai transcribe",
+        "azure llm speech"
       ],
       "qwen|stt": [],
       "deepgram|tts": [
@@ -268,9 +269,9 @@
       "id": "google/gemini-4-carbon",
       "name": "Gemini 4 Carbon",
       "provider": "Google",
-      "input": 2,
-      "output": 10,
-      "cached": 0.1,
+      "input": 4,
+      "output": 20,
+      "cached": 0.2,
       "context": 1048576,
       "created": 1794326871
     },
@@ -279,9 +280,9 @@
       "id": "google/gemini-4-argon",
       "name": "Gemini 4 Argon",
       "provider": "Google",
-      "input": 2,
-      "output": 10,
-      "cached": 0.1,
+      "input": 4,
+      "output": 20,
+      "cached": 0.2,
       "context": 1048576,
       "created": 1791907477
     },
@@ -653,8 +654,8 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM 5.3 Flash",
       "provider": "智谱 GLM",
-      "input": 0.0356,
-      "output": 0.0815,
+      "input": 0.15,
+      "output": 0.5,
       "cached": 0.03,
       "context": 1048576,
       "created": 1787752741
@@ -1023,6 +1024,26 @@
     },
     {
       "category": "speech",
+      "id": "microsoft/azure-llm-speech",
+      "name": "Azure LLM Speech",
+      "provider": "Microsoft",
+      "kind": "stt",
+      "unitPrice": 0.006,
+      "unit": "分钟",
+      "created": 1796172954
+    },
+    {
+      "category": "speech",
+      "id": "microsoft/mai-transcribe-2",
+      "name": "MAI-Transcribe 2",
+      "provider": "Microsoft",
+      "kind": "stt",
+      "unitPrice": 0.00167,
+      "unit": "分钟",
+      "created": 1788396586
+    },
+    {
+      "category": "speech",
       "id": "bytedance-seed/seed-tts-3-0",
       "name": "Seed-TTS 3.0",
       "provider": "字节跳动",
@@ -1250,16 +1271,6 @@
       "unitPrice": 0.006,
       "unit": "分钟",
       "created": 1785353735
-    },
-    {
-      "category": "speech",
-      "id": "microsoft/mai-transcribe-2",
-      "name": "MAI-Transcribe 2",
-      "provider": "Microsoft",
-      "kind": "stt",
-      "unitPrice": 0.00167,
-      "unit": "分钟",
-      "created": 1788396586
     },
     {
       "category": "speech",
