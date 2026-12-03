@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T02:34:39.932Z",
-  "checkedAt": "2026-12-02T02:34:39.932Z",
+  "updated": "2026-12-03T07:25:04.208Z",
+  "checkedAt": "2026-12-03T07:25:04.208Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-02T02:34:39.170Z"
+      "lastSeen": "2026-12-03T07:25:03.577Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,15 +12,15 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-02T02:34:39.170Z"
+      "lastSeen": "2026-12-03T07:25:03.576Z"
     }
   },
   "tiers": {
     "text": {
       "google|": [
         "gemini neon",
-        "gemini carbon",
         "gemini flash",
+        "gemini carbon",
         "gemini argon",
         "gemini flash lite",
         "gemini hydrogen"
@@ -50,8 +50,7 @@
         "minimax"
       ],
       "deepseek|": [
-        "deepseek flash",
-        "deepseek pro"
+        "deepseek flash"
       ],
       "mistralai|": [
         "mistral large",
@@ -109,16 +108,16 @@
       ],
       "qwen|": [
         "qwen image turbo",
-        "qwen image pro",
-        "qwen image"
+        "qwen image",
+        "qwen image pro"
       ],
       "black-forest-labs|": [
         "flux image klein"
       ],
       "google|": [
         "nano banana",
-        "nano banana pro",
-        "nano banana lite"
+        "nano banana lite",
+        "nano banana pro"
       ],
       "microsoft|": [
         "mai image flash",
@@ -171,8 +170,8 @@
         "assemblyai tts"
       ],
       "mistralai|tts": [
-        "voxtral mini tts",
-        "voxtral tts"
+        "voxtral tts",
+        "voxtral mini tts"
       ],
       "mistralai|stt": [
         "voxtral mini transcribe",
@@ -187,7 +186,7 @@
       ],
       "elevenlabs|tts": [
         "eleven",
-        "eleven flash"
+        "eleven turbo"
       ],
       "elevenlabs|stt": [
         "scribe"
@@ -242,6 +241,28 @@
     }
   },
   "models": [
+    {
+      "category": "text",
+      "id": "z-ai/glm-5.4",
+      "name": "GLM 5.4",
+      "provider": "智谱 GLM",
+      "input": 1.4,
+      "output": 4.4,
+      "cached": 0.26,
+      "context": 1048576,
+      "created": 1796186836
+    },
+    {
+      "category": "text",
+      "id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "provider": "智谱 GLM",
+      "input": 0.15,
+      "output": 0.5,
+      "cached": 0.03,
+      "context": 1048576,
+      "created": 1787752741
+    },
     {
       "category": "text",
       "id": "google/gemini-4-neon",
@@ -335,9 +356,9 @@
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "name": "MiMo-V2.6-Flash-MOPD",
       "provider": "Xiaomi",
-      "input": 0.5,
-      "output": 1,
-      "cached": 0.05,
+      "input": 0.25,
+      "output": 0.5,
+      "cached": 0.025,
       "context": 1048576,
       "created": 1795456634
     },
@@ -637,39 +658,6 @@
       "cached": 0.001,
       "context": 1048576,
       "created": 1792225624
-    },
-    {
-      "category": "text",
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
-      "provider": "DeepSeek",
-      "input": 0.111,
-      "output": 4.3,
-      "cached": 0.097,
-      "context": 1048576,
-      "created": 1786549364
-    },
-    {
-      "category": "text",
-      "id": "z-ai/glm-5.3-flash",
-      "name": "GLM 5.3 Flash",
-      "provider": "智谱 GLM",
-      "input": 0.15,
-      "output": 0.5,
-      "cached": 0.03,
-      "context": 1048576,
-      "created": 1787752741
-    },
-    {
-      "category": "text",
-      "id": "z-ai/glm-5.3",
-      "name": "GLM 5.3",
-      "provider": "智谱 GLM",
-      "input": 0.0699,
-      "output": 1.4,
-      "cached": 0.0689,
-      "context": 1048576,
-      "created": 1787086655
     },
     {
       "category": "text",
@@ -1024,6 +1012,46 @@
     },
     {
       "category": "speech",
+      "id": "bytedance-seed/seed-audio-1-5",
+      "name": "Seed Audio 1.5",
+      "provider": "字节跳动",
+      "kind": "tts",
+      "unitPrice": 0.15,
+      "unit": "分钟",
+      "created": 1796243905
+    },
+    {
+      "category": "speech",
+      "id": "bytedance-seed/seed-tts-3-0",
+      "name": "Seed-TTS 3.0",
+      "provider": "字节跳动",
+      "kind": "tts",
+      "unitPrice": 20,
+      "unit": "M 字符",
+      "created": 1795635744
+    },
+    {
+      "category": "speech",
+      "id": "qwen/qwen-audio-3.1-tts-plus",
+      "name": "Qwen-Audio-3.1-TTS Plus",
+      "provider": "通义千问",
+      "kind": "tts",
+      "unitPrice": 30,
+      "unit": "M 字符",
+      "created": 1796228382
+    },
+    {
+      "category": "speech",
+      "id": "qwen/qwen-audio-3.1-tts-flash",
+      "name": "Qwen-Audio-3.1-TTS Flash",
+      "provider": "通义千问",
+      "kind": "tts",
+      "input": 0.23,
+      "output": 1.87,
+      "created": 1796228378
+    },
+    {
+      "category": "speech",
       "id": "microsoft/azure-llm-speech",
       "name": "Azure LLM Speech",
       "provider": "Microsoft",
@@ -1044,23 +1072,43 @@
     },
     {
       "category": "speech",
-      "id": "bytedance-seed/seed-tts-3-0",
-      "name": "Seed-TTS 3.0",
-      "provider": "字节跳动",
-      "kind": "tts",
-      "unitPrice": 20,
-      "unit": "M 字符",
-      "created": 1795635744
+      "id": "fish-audio/transcribe-1-pro",
+      "name": "Transcribe 1 Pro",
+      "provider": "Fish Audio",
+      "kind": "stt",
+      "unitPrice": 0.006,
+      "unit": "分钟",
+      "created": 1790278301
     },
     {
       "category": "speech",
-      "id": "bytedance-seed/seed-audio-1-0",
-      "name": "Seed Audio 1.0",
-      "provider": "字节跳动",
-      "kind": "tts",
-      "unitPrice": 0.15,
+      "id": "fish-audio/transcribe-1",
+      "name": "Transcribe 1",
+      "provider": "Fish Audio",
+      "kind": "stt",
+      "unitPrice": 0.006,
       "unit": "分钟",
-      "created": 1790372476
+      "created": 1785353735
+    },
+    {
+      "category": "speech",
+      "id": "fish-audio/drama-3",
+      "name": "Drama 3",
+      "provider": "Fish Audio",
+      "kind": "tts",
+      "unitPrice": 10,
+      "unit": "M 字符",
+      "created": 1791910176
+    },
+    {
+      "category": "speech",
+      "id": "fish-audio/s2-pro",
+      "name": "S2 Pro",
+      "provider": "Fish Audio",
+      "kind": "tts",
+      "unitPrice": 15,
+      "unit": "M 字符",
+      "created": 1785353734
     },
     {
       "category": "speech",
@@ -1164,26 +1212,6 @@
     },
     {
       "category": "speech",
-      "id": "fish-audio/drama-3",
-      "name": "Drama 3",
-      "provider": "Fish Audio",
-      "kind": "tts",
-      "unitPrice": 10,
-      "unit": "M 字符",
-      "created": 1791910176
-    },
-    {
-      "category": "speech",
-      "id": "fish-audio/s2-pro",
-      "name": "S2 Pro",
-      "provider": "Fish Audio",
-      "kind": "tts",
-      "unitPrice": 15,
-      "unit": "M 字符",
-      "created": 1785353734
-    },
-    {
-      "category": "speech",
       "id": "elevenlabs/eleven-v4",
       "name": "Eleven v4",
       "provider": "ElevenLabs",
@@ -1194,13 +1222,13 @@
     },
     {
       "category": "speech",
-      "id": "elevenlabs/eleven-flash-v2.5",
-      "name": "Eleven Flash v2.5",
+      "id": "elevenlabs/eleven-v4-turbo",
+      "name": "Eleven v4 Turbo",
       "provider": "ElevenLabs",
       "kind": "tts",
       "unitPrice": 40,
       "unit": "M 字符",
-      "created": 1791386250
+      "created": 1791386280
     },
     {
       "category": "speech",
@@ -1254,26 +1282,6 @@
     },
     {
       "category": "speech",
-      "id": "fish-audio/transcribe-1-pro",
-      "name": "Transcribe 1 Pro",
-      "provider": "Fish Audio",
-      "kind": "stt",
-      "unitPrice": 0.006,
-      "unit": "分钟",
-      "created": 1790278301
-    },
-    {
-      "category": "speech",
-      "id": "fish-audio/transcribe-1",
-      "name": "Transcribe 1",
-      "provider": "Fish Audio",
-      "kind": "stt",
-      "unitPrice": 0.006,
-      "unit": "分钟",
-      "created": 1785353735
-    },
-    {
-      "category": "speech",
       "id": "deepgram/flux-tts",
       "name": "Flux TTS",
       "provider": "Deepgram",
@@ -1311,26 +1319,6 @@
       "unitPrice": 0.0002,
       "unit": "分钟",
       "created": 1777642266
-    },
-    {
-      "category": "speech",
-      "id": "qwen/qwen-audio-3.0-tts-flash",
-      "name": "Qwen-Audio-3.0-TTS Flash",
-      "provider": "通义千问",
-      "kind": "tts",
-      "unitPrice": 15,
-      "unit": "M 字符",
-      "created": 1784817207
-    },
-    {
-      "category": "speech",
-      "id": "qwen/qwen-audio-3.0-tts-plus",
-      "name": "Qwen-Audio-3.0-TTS Plus",
-      "provider": "通义千问",
-      "kind": "tts",
-      "unitPrice": 20,
-      "unit": "M 字符",
-      "created": 1784817207
     },
     {
       "category": "speech",
