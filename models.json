@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03T07:25:04.208Z",
-  "checkedAt": "2026-12-03T07:25:04.208Z",
+  "updated": "2026-12-04T07:57:12.084Z",
+  "checkedAt": "2026-12-04T07:57:12.084Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-03T07:25:03.577Z"
+      "lastSeen": "2026-12-04T07:57:08.603Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-03T07:25:03.576Z"
+      "lastSeen": "2026-12-04T07:57:08.602Z"
     }
   },
   "tiers": {
@@ -116,8 +116,7 @@
       ],
       "google|": [
         "nano banana",
-        "nano banana lite",
-        "nano banana pro"
+        "nano banana lite"
       ],
       "microsoft|": [
         "mai image flash",
@@ -226,11 +225,12 @@
         "whisper large"
       ],
       "qwen|tts": [
-        "qwen audio tts plus",
-        "qwen audio tts flash"
+        "qwen audio tts flash",
+        "qwen audio tts plus"
       ],
       "minimax|tts": [
-        "speech hd"
+        "speech hd",
+        "speech turbo"
       ],
       "deepgram|stt": [
         "nova"
@@ -241,6 +241,28 @@
     }
   },
   "models": [
+    {
+      "category": "text",
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax M4",
+      "provider": "MiniMax",
+      "input": 0.8,
+      "output": 3.1,
+      "cached": 0.05,
+      "context": 1000000,
+      "created": 1796311489
+    },
+    {
+      "category": "text",
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "provider": "MiniMax",
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
+      "context": 1048576,
+      "created": 1792379569
+    },
     {
       "category": "text",
       "id": "z-ai/glm-5.4",
@@ -628,28 +650,6 @@
     },
     {
       "category": "text",
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax M3.1 Flash",
-      "provider": "MiniMax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
-      "context": 1048576,
-      "created": 1792379569
-    },
-    {
-      "category": "text",
-      "id": "minimax/minimax-m3",
-      "name": "MiniMax M3",
-      "provider": "MiniMax",
-      "input": 0.3,
-      "output": 1.2,
-      "cached": 0.06,
-      "context": 1048576,
-      "created": 1780245374
-    },
-    {
-      "category": "text",
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
@@ -705,6 +705,22 @@
     },
     {
       "category": "image",
+      "id": "recraft/recraft-v4.1-flash-v2",
+      "name": "Recraft V4.1 Flash V2",
+      "provider": "Recraft",
+      "perImage": 0.007,
+      "created": 1794608385
+    },
+    {
+      "category": "image",
+      "id": "black-forest-labs/flux-3-image-klein",
+      "name": "FLUX 3 Image Klein",
+      "provider": "FLUX",
+      "perImage": 0.008,
+      "created": 1792083863
+    },
+    {
+      "category": "image",
       "id": "microsoft/mai-image-2.7-flash",
       "name": "MAI-Image-2.7 Flash",
       "provider": "Microsoft",
@@ -720,14 +736,6 @@
       "input": 5,
       "imageOutput": 34,
       "created": 1794938261
-    },
-    {
-      "category": "image",
-      "id": "recraft/recraft-v4.1-flash-v2",
-      "name": "Recraft V4.1 Flash V2",
-      "provider": "Recraft",
-      "perImage": 0.007,
-      "created": 1794608385
     },
     {
       "category": "image",
@@ -816,14 +824,6 @@
     },
     {
       "category": "image",
-      "id": "black-forest-labs/flux-3-image-klein",
-      "name": "FLUX 3 Image Klein",
-      "provider": "FLUX",
-      "perImage": 0.008,
-      "created": 1792083863
-    },
-    {
-      "category": "image",
       "id": "google/gemini-nano-banana-2.1",
       "name": "Nano Banana 2.1",
       "provider": "Google",
@@ -839,15 +839,6 @@
       "input": 0.25,
       "imageOutput": 30,
       "created": 1782837225
-    },
-    {
-      "category": "image",
-      "id": "google/gemini-3-pro-image",
-      "name": "Nano Banana Pro",
-      "provider": "Google",
-      "input": 2,
-      "imageOutput": 120,
-      "created": 1781754054
     },
     {
       "category": "image",
@@ -1012,6 +1003,26 @@
     },
     {
       "category": "speech",
+      "id": "microsoft/mai-transcribe-2.5",
+      "name": "MAI-Transcribe 2.5",
+      "provider": "Microsoft",
+      "kind": "stt",
+      "unitPrice": 0.00167,
+      "unit": "分钟",
+      "created": 1796310768
+    },
+    {
+      "category": "speech",
+      "id": "microsoft/azure-llm-speech",
+      "name": "Azure LLM Speech",
+      "provider": "Microsoft",
+      "kind": "stt",
+      "unitPrice": 0.006,
+      "unit": "分钟",
+      "created": 1796172954
+    },
+    {
+      "category": "speech",
       "id": "bytedance-seed/seed-audio-1-5",
       "name": "Seed Audio 1.5",
       "provider": "字节跳动",
@@ -1049,26 +1060,6 @@
       "input": 0.23,
       "output": 1.87,
       "created": 1796228378
-    },
-    {
-      "category": "speech",
-      "id": "microsoft/azure-llm-speech",
-      "name": "Azure LLM Speech",
-      "provider": "Microsoft",
-      "kind": "stt",
-      "unitPrice": 0.006,
-      "unit": "分钟",
-      "created": 1796172954
-    },
-    {
-      "category": "speech",
-      "id": "microsoft/mai-transcribe-2",
-      "name": "MAI-Transcribe 2",
-      "provider": "Microsoft",
-      "kind": "stt",
-      "unitPrice": 0.00167,
-      "unit": "分钟",
-      "created": 1788396586
     },
     {
       "category": "speech",
@@ -1329,6 +1320,16 @@
       "unitPrice": 100,
       "unit": "M 字符",
       "created": 1784164001
+    },
+    {
+      "category": "speech",
+      "id": "minimax/speech-2.8-turbo",
+      "name": "Speech 2.8 Turbo",
+      "provider": "MiniMax",
+      "kind": "tts",
+      "unitPrice": 60,
+      "unit": "M 字符",
+      "created": 1784164000
     },
     {
       "category": "speech",
