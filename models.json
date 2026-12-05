@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T07:48:27.070Z",
-  "checkedAt": "2026-12-05T07:48:27.070Z",
+  "updated": "2026-12-05T20:30:58.775Z",
+  "checkedAt": "2026-12-05T20:30:58.775Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-05T07:48:25.930Z"
+      "lastSeen": "2026-12-05T20:30:57.198Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-05T07:48:25.930Z"
+      "lastSeen": "2026-12-05T20:30:57.198Z"
     }
   },
   "tiers": {
@@ -27,8 +27,8 @@
       ],
       "anthropic|": [
         "claude opus",
-        "claude sonnet",
         "claude fable",
+        "claude sonnet",
         "claude haiku"
       ],
       "z-ai|": [
@@ -111,7 +111,8 @@
         "qwen image pro"
       ],
       "black-forest-labs|": [
-        "flux image klein"
+        "flux image klein",
+        "flux image"
       ],
       "google|": [
         "nano banana",
@@ -256,9 +257,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0075,
       "context": 1048576,
       "created": 1792379569
     },
@@ -509,9 +510,9 @@
       "id": "tencent/hy4",
       "name": "Hy4",
       "provider": "Tencent",
-      "input": 0.834,
-      "output": 2.501,
-      "cached": 0.042,
+      "input": 0.417,
+      "output": 1.2505,
+      "cached": 0.021,
       "context": 1048576,
       "created": 1793766031
     },
@@ -698,6 +699,14 @@
       "provider": "Recraft",
       "perImage": 0.007,
       "created": 1794608385
+    },
+    {
+      "category": "image",
+      "id": "black-forest-labs/flux-3-1-image",
+      "name": "FLUX 3.1 Image",
+      "provider": "FLUX",
+      "perImage": 0.0075,
+      "created": 1796323632
     },
     {
       "category": "image",
