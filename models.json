@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T20:52:24.870Z",
-  "checkedAt": "2026-12-04T20:52:24.870Z",
+  "updated": "2026-12-05T07:48:27.070Z",
+  "checkedAt": "2026-12-05T07:48:27.070Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-04T20:52:24.258Z"
+      "lastSeen": "2026-12-05T07:48:25.930Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-04T20:52:24.258Z"
+      "lastSeen": "2026-12-05T07:48:25.930Z"
     }
   },
   "tiers": {
@@ -66,8 +66,8 @@
         "grok"
       ],
       "bytedance-seed|": [
-        "seed lite",
         "seed turbo",
+        "seed lite",
         "seed mini"
       ],
       "meta|": [
@@ -84,7 +84,6 @@
       "xiaomi|": [
         "mimo flash",
         "mimo pro",
-        "mimo pro ultraspeed",
         "mimo flash mopd"
       ]
     },
@@ -184,8 +183,8 @@
         "s pro"
       ],
       "elevenlabs|tts": [
-        "eleven",
-        "eleven turbo"
+        "eleven turbo",
+        "eleven flash"
       ],
       "elevenlabs|stt": [
         "scribe"
@@ -257,9 +256,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.075,
-      "output": 0.3,
-      "cached": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
       "context": 1048576,
       "created": 1792379569
     },
@@ -383,17 +382,6 @@
       "cached": 0.025,
       "context": 1048576,
       "created": 1795456634
-    },
-    {
-      "category": "text",
-      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
-      "name": "MiMo-V2.6-Pro-UltraSpeed",
-      "provider": "Xiaomi",
-      "input": 4.35,
-      "output": 8.7,
-      "cached": 0.036,
-      "context": 1048576,
-      "created": 1790021267
     },
     {
       "category": "text",
@@ -521,9 +509,9 @@
       "id": "tencent/hy4",
       "name": "Hy4",
       "provider": "Tencent",
-      "input": 0.417,
-      "output": 1.2505,
-      "cached": 0.021,
+      "input": 0.834,
+      "output": 2.501,
+      "cached": 0.042,
       "context": 1048576,
       "created": 1793766031
     },
@@ -1203,16 +1191,6 @@
     },
     {
       "category": "speech",
-      "id": "elevenlabs/eleven-v4",
-      "name": "Eleven v4",
-      "provider": "ElevenLabs",
-      "kind": "tts",
-      "unitPrice": 80,
-      "unit": "M 字符",
-      "created": 1791386285
-    },
-    {
-      "category": "speech",
       "id": "elevenlabs/eleven-v4-turbo",
       "name": "Eleven v4 Turbo",
       "provider": "ElevenLabs",
@@ -1220,6 +1198,16 @@
       "unitPrice": 40,
       "unit": "M 字符",
       "created": 1791386280
+    },
+    {
+      "category": "speech",
+      "id": "elevenlabs/eleven-flash-v2.5",
+      "name": "Eleven Flash v2.5",
+      "provider": "ElevenLabs",
+      "kind": "tts",
+      "unitPrice": 40,
+      "unit": "M 字符",
+      "created": 1791386250
     },
     {
       "category": "speech",
