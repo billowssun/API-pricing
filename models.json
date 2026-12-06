@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T07:36:49.397Z",
-  "checkedAt": "2026-12-06T07:36:49.397Z",
+  "updated": "2026-12-06T20:33:14.330Z",
+  "checkedAt": "2026-12-06T20:33:14.330Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-06T07:36:48.590Z"
+      "lastSeen": "2026-12-06T20:33:13.812Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-06T07:36:48.590Z"
+      "lastSeen": "2026-12-06T20:33:13.811Z"
     }
   },
   "tiers": {
@@ -207,8 +207,8 @@
         "transcribe"
       ],
       "google|tts": [
-        "gemini flash lite tts",
         "gemini flash tts",
+        "gemini flash lite tts",
         "gemini pro tts"
       ],
       "microsoft|stt": [
@@ -257,9 +257,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0075,
       "context": 1048576,
       "created": 1792379569
     },
@@ -279,8 +279,8 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM 5.3 Flash",
       "provider": "智谱 GLM",
-      "input": 0.15,
-      "output": 0.5,
+      "input": 0.0356,
+      "output": 0.0815,
       "cached": 0.03,
       "context": 1048576,
       "created": 1787752741
