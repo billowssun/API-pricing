@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T20:33:14.330Z",
-  "checkedAt": "2026-12-06T20:33:14.330Z",
+  "updated": "2026-12-07T08:16:00.259Z",
+  "checkedAt": "2026-12-07T08:16:00.259Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-06T20:33:13.812Z"
+      "lastSeen": "2026-12-07T08:15:59.392Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-06T20:33:13.811Z"
+      "lastSeen": "2026-12-07T08:15:59.391Z"
     }
   },
   "tiers": {
@@ -28,8 +28,8 @@
       "anthropic|": [
         "claude opus",
         "claude sonnet",
-        "claude fable",
-        "claude haiku"
+        "claude haiku",
+        "claude fable"
       ],
       "z-ai|": [
         "glm flash",
@@ -107,8 +107,8 @@
       ],
       "qwen|": [
         "qwen image turbo",
-        "qwen image",
-        "qwen image pro"
+        "qwen image pro",
+        "qwen image"
       ],
       "black-forest-labs|": [
         "flux image klein",
@@ -257,9 +257,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.075,
-      "output": 0.3,
-      "cached": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
       "context": 1048576,
       "created": 1792379569
     },
