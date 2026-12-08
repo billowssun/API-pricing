@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T08:16:00.259Z",
-  "checkedAt": "2026-12-07T08:16:00.259Z",
+  "updated": "2026-12-08T02:01:54.169Z",
+  "checkedAt": "2026-12-08T02:01:54.169Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-07T08:15:59.392Z"
+      "lastSeen": "2026-12-08T02:01:53.105Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,11 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-07T08:15:59.391Z"
+      "lastSeen": "2026-12-08T02:01:53.105Z"
+    },
+    "amazon": {
+      "name": "Amazon Ergo",
+      "lastSeen": "2026-12-08T02:01:53.105Z"
     }
   },
   "tiers": {
@@ -74,8 +78,8 @@
         "muse spark contributor",
         "muse wonder",
         "muse ember",
-        "muse spark",
-        "muse spark open"
+        "muse spark open",
+        "muse spark"
       ],
       "tencent|": [
         "hy flash",
@@ -85,6 +89,9 @@
         "mimo flash",
         "mimo pro",
         "mimo flash mopd"
+      ],
+      "amazon|": [
+        "amazon ergo"
       ]
     },
     "image": {
@@ -207,15 +214,18 @@
         "transcribe"
       ],
       "google|tts": [
-        "gemini flash tts",
         "gemini flash lite tts",
+        "gemini flash tts",
         "gemini pro tts"
       ],
       "microsoft|stt": [
         "mai transcribe",
         "azure llm speech"
       ],
-      "qwen|stt": [],
+      "qwen|stt": [
+        "qwen audio asr flash filetrans",
+        "qwen audio asr flash"
+      ],
       "deepgram|tts": [
         "aura",
         "flux tts"
@@ -226,7 +236,8 @@
       ],
       "qwen|tts": [
         "qwen audio tts flash",
-        "qwen audio tts plus"
+        "qwen audio tts plus",
+        "qwen audio tts next"
       ],
       "minimax|tts": [
         "speech hd",
@@ -279,11 +290,22 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM 5.3 Flash",
       "provider": "智谱 GLM",
-      "input": 0.0356,
-      "output": 0.0815,
+      "input": 0.0399,
+      "output": 0.0784,
       "cached": 0.03,
       "context": 1048576,
       "created": 1787752741
+    },
+    {
+      "category": "text",
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "provider": "Amazon Ergo",
+      "input": 1,
+      "output": 3,
+      "cached": 0.03,
+      "context": 1048576,
+      "created": 1796147413
     },
     {
       "category": "text",
@@ -378,9 +400,9 @@
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "name": "MiMo-V2.6-Flash-MOPD",
       "provider": "Xiaomi",
-      "input": 0.25,
-      "output": 0.5,
-      "cached": 0.025,
+      "input": 0.5,
+      "output": 1,
+      "cached": 0.05,
       "context": 1048576,
       "created": 1795456634
     },
@@ -1000,6 +1022,66 @@
     },
     {
       "category": "speech",
+      "id": "qwen/qwen-audio-3.1-asr-flash-filetrans",
+      "name": "Qwen-Audio-3.1-ASR Flash Filetrans",
+      "provider": "通义千问",
+      "kind": "stt",
+      "input": 0.15,
+      "output": 0.47,
+      "created": 1796672508
+    },
+    {
+      "category": "speech",
+      "id": "qwen/qwen-audio-3.1-asr-flash",
+      "name": "Qwen-Audio-3.1-ASR Flash",
+      "provider": "通义千问",
+      "kind": "stt",
+      "input": 0.15,
+      "output": 0.47,
+      "created": 1796672506
+    },
+    {
+      "category": "speech",
+      "id": "qwen/qwen-audio-3.1-tts-next",
+      "name": "Qwen-Audio-3.1-TTS Next",
+      "provider": "通义千问",
+      "kind": "tts",
+      "input": 0.93,
+      "output": 1.87,
+      "created": 1796672504
+    },
+    {
+      "category": "speech",
+      "id": "qwen/qwen-audio-3.1-tts-plus",
+      "name": "Qwen-Audio-3.1-TTS Plus",
+      "provider": "通义千问",
+      "kind": "tts",
+      "unitPrice": 30,
+      "unit": "M 字符",
+      "created": 1796228382
+    },
+    {
+      "category": "speech",
+      "id": "qwen/qwen-audio-3.1-tts-flash",
+      "name": "Qwen-Audio-3.1-TTS Flash",
+      "provider": "通义千问",
+      "kind": "tts",
+      "input": 0.23,
+      "output": 1.87,
+      "created": 1796228378
+    },
+    {
+      "category": "speech",
+      "id": "assemblyai/assemblyai-tts-1-1",
+      "name": "AssemblyAI TTS 1.1",
+      "provider": "AssemblyAI",
+      "kind": "tts",
+      "unitPrice": 15,
+      "unit": "M 字符",
+      "created": 1796667942
+    },
+    {
+      "category": "speech",
       "id": "microsoft/mai-transcribe-2.5",
       "name": "MAI-Transcribe 2.5",
       "provider": "Microsoft",
@@ -1037,26 +1119,6 @@
       "unitPrice": 20,
       "unit": "M 字符",
       "created": 1795635744
-    },
-    {
-      "category": "speech",
-      "id": "qwen/qwen-audio-3.1-tts-plus",
-      "name": "Qwen-Audio-3.1-TTS Plus",
-      "provider": "通义千问",
-      "kind": "tts",
-      "unitPrice": 30,
-      "unit": "M 字符",
-      "created": 1796228382
-    },
-    {
-      "category": "speech",
-      "id": "qwen/qwen-audio-3.1-tts-flash",
-      "name": "Qwen-Audio-3.1-TTS Flash",
-      "provider": "通义千问",
-      "kind": "tts",
-      "input": 0.23,
-      "output": 1.87,
-      "created": 1796228378
     },
     {
       "category": "speech",
@@ -1137,16 +1199,6 @@
       "unitPrice": 0.00167,
       "unit": "分钟",
       "created": 1794329167
-    },
-    {
-      "category": "speech",
-      "id": "assemblyai/assemblyai-tts-1",
-      "name": "AssemblyAI TTS 1",
-      "provider": "AssemblyAI",
-      "kind": "tts",
-      "unitPrice": 15,
-      "unit": "M 字符",
-      "created": 1793217672
     },
     {
       "category": "speech",
