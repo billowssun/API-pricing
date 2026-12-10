@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T11:25:45.211Z",
-  "checkedAt": "2026-12-09T11:25:45.211Z",
+  "updated": "2026-12-10T03:04:24.190Z",
+  "checkedAt": "2026-12-10T03:04:24.190Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-09T11:25:43.560Z"
+      "lastSeen": "2026-12-10T03:04:23.624Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-09T11:25:43.560Z"
+      "lastSeen": "2026-12-10T03:04:23.624Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -26,14 +26,14 @@
         "gemini flash",
         "gemini carbon",
         "gemini flash lite",
-        "gemini argon",
-        "gemini hydrogen"
+        "gemini hydrogen",
+        "gemini argon"
       ],
       "anthropic|": [
         "claude opus",
         "claude sonnet",
-        "claude haiku",
-        "claude fable"
+        "claude fable",
+        "claude haiku"
       ],
       "z-ai|": [
         "glm flash",
@@ -75,11 +75,11 @@
         "seed turbo"
       ],
       "meta|": [
+        "muse ember",
         "muse spark contributor",
         "muse wonder",
-        "muse ember",
-        "muse spark open",
-        "muse spark"
+        "muse spark",
+        "muse spark open"
       ],
       "tencent|": [
         "hy flash",
@@ -112,8 +112,8 @@
         "gpt image flare"
       ],
       "qwen|": [
-        "qwen image turbo",
         "qwen image pro",
+        "qwen image turbo",
         "qwen image"
       ],
       "black-forest-labs|": [
@@ -344,9 +344,9 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM 5.3 Flash",
       "provider": "智谱 GLM",
-      "input": 0.042,
-      "output": 0.184,
-      "cached": 0.041,
+      "input": 0.105,
+      "output": 0.34,
+      "cached": 0.02,
       "context": 1048576,
       "created": 1787752741
     },
@@ -663,9 +663,9 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
-      "input": 0.02,
-      "output": 0.2,
-      "cached": 0.001,
+      "input": 0.045,
+      "output": 0.25,
+      "cached": 0.0025,
       "context": 1048576,
       "created": 1792225624
     },
