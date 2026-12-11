@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T22:47:26.034Z",
-  "checkedAt": "2026-12-10T22:47:26.034Z",
+  "updated": "2026-12-11T15:09:01.423Z",
+  "checkedAt": "2026-12-11T15:09:01.423Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-10T22:47:24.609Z"
+      "lastSeen": "2026-12-11T15:09:00.869Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-10T22:47:24.609Z"
+      "lastSeen": "2026-12-11T15:09:00.869Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -78,8 +78,8 @@
         "muse ember",
         "muse wonder",
         "muse spark contributor",
-        "muse spark",
-        "muse spark open"
+        "muse spark open",
+        "muse spark"
       ],
       "tencent|": [
         "hy flash",
@@ -234,8 +234,8 @@
         "whisper large"
       ],
       "qwen|tts": [
-        "qwen audio tts flash",
         "qwen audio tts plus",
+        "qwen audio tts flash",
         "qwen audio tts next"
       ],
       "minimax|tts": [
@@ -586,9 +586,9 @@
       "id": "tencent/hy4",
       "name": "Hy4",
       "provider": "Tencent",
-      "input": 0.834,
-      "output": 2.501,
-      "cached": 0.042,
+      "input": 0.417,
+      "output": 1.2505,
+      "cached": 0.021,
       "context": 1048576,
       "created": 1793766031
     },
