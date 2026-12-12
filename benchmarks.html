@@ -1,25 +1,67 @@
 <!doctype html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
-<title>Artificial Analysis · 大模型 API 价格</title><link rel="stylesheet" href="./benchmarks.css"></head>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>网页开发榜 · 大模型 API 价格</title>
+<style>
+:root{color-scheme:light;--bg:#f6f8fa;--ink:#14251e;--muted:#54665d;--line:#dde7e0;--green:#176241;--bar:#439267;--surface:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}main{width:min(100% - 40px,1056px);margin:32px auto 50px}
+a{color:var(--green);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}header>a{white-space:nowrap;margin-top:4px}.eyebrow{color:var(--green);font-size:12px;font-weight:750;letter-spacing:.07em}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.08;letter-spacing:-.04em;margin:12px 0}p{margin:0;color:var(--muted)}.meta{margin:14px 0 22px;font-variant-numeric:tabular-nums}.updates{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}.update{border:1px solid var(--line);border-radius:12px;padding:11px 15px;background:#eef6f0}.update-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 10px}.update strong{font-variant-numeric:tabular-nums;font-size:19px}.tag{font-size:11px;color:var(--green);padding:2px 7px;border-radius:6px;background:#dcefe2}.update p{font-size:12px;margin-top:3px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 24px}.toolbar{display:flex;gap:10px;justify-content:space-between;align-items:end;margin-bottom:15px}h2{font-size:20px;margin:0 0 2px}.hint{font-size:12px}
+input,button{font:inherit;color:var(--ink);background:#fff;border:1px solid #cbd9cf;border-radius:8px;padding:8px 11px}input{width:min(100%,240px)}button{cursor:pointer;color:var(--green);font-weight:650}button:hover{background:#f1f8f3}:focus-visible{outline:2px solid #178251;outline-offset:2px}
+.grid{display:grid;grid-template-columns:40px minmax(145px,1.05fr) minmax(120px,1.55fr) 74px;align-items:center;column-gap:12px}.head{font-size:12px;color:var(--muted);margin-bottom:6px}.num{text-align:right;font-variant-numeric:tabular-nums}.item{padding:10px 0;border-top:1px solid #edf1ee;min-height:50px}.rank{color:var(--green);font-variant-numeric:tabular-nums;font-weight:650}.model{line-height:1.25;min-width:0;overflow-wrap:anywhere;font-weight:650}.model small{display:block;font-weight:400;color:var(--muted);font-size:11px;margin-top:3px}.track{height:17px;position:relative;background:repeating-linear-gradient(90deg,#eef2ef 0 1px,transparent 1px 25%),#f8faf8;border-radius:3px}.bar{background:var(--bar);position:absolute;left:0;top:5px;height:7px;border-radius:3px}.interval{position:absolute;top:8px;height:1px;background:#213931;border-left:1px solid;border-right:1px solid}.interval:before,.interval:after{content:"";position:absolute;top:-3px;width:1px;height:7px;background:#213931}.interval:before{left:-1px}.interval:after{right:-1px}.point{width:1px;height:11px;position:absolute;top:3px;background:#104527}.ticks{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}.footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}.sources{font-size:12px;margin-top:13px}.empty{padding:16px 0}
+@media(max-width:600px){main{width:calc(100% - 24px);margin:20px auto 30px}.panel{padding:14px 12px}.grid{grid-template-columns:25px minmax(0,1.18fr) minmax(44px,1fr) 46px;column-gap:6px}.item{padding:8px 0}.model{font-size:12px}.update{padding:9px 10px}.update strong{font-size:16px}.update b{font-size:12px}.update p{line-height:1.35}.toolbar{align-items:start;flex-direction:column}.toolbar input{width:100%}.ticks span:nth-child(2),.ticks span:nth-child(4){display:none}}
+</style></head>
 <body><main>
-<header><div><div class="eyebrow"><span></span> 大模型 API 价格 <span class="badge">AA 预览</span></div><h1>模型能力评测</h1><p>能力看 Artificial Analysis，API 报价看 OpenRouter。</p></div><a href="https://pricing.pddshop.cc/">← API 价格</a></header>
-<nav aria-label="Artificial Analysis 官方榜单" style="padding:7px 10px;gap:8px 13px">
-<a href="https://artificialanalysis.ai/models/">语言模型</a>
-<a href="https://artificialanalysis.ai/models?cost=intelligence-vs-cost-per-task">能力 / 成本图</a>
-<a href="https://artificialanalysis.ai/image/leaderboard/text-to-image">图片生成</a>
-<a href="https://artificialanalysis.ai/video/leaderboard/text-to-video">视频生成</a>
-</nav>
-<section class="panel" aria-labelledby="chart-title">
- <div class="panel-top"><div><h2 id="chart-title">能力与成本</h2><p id="state" class="sub" role="status">正在检查 AA 数据…</p></div>
- <select id="metric" aria-label="能力维度" hidden><option value="intelligence">综合能力</option><option value="coding">编程</option><option value="agentic">Agent</option><option value="engineering">工程</option></select></div>
- <div id="plot"></div><p id="selection" class="selection"><a href="https://artificialanalysis.ai/models/gpt-6-2-sol/">GPT‑6.2 Sol · AA 官方评测 →</a></p>
+<header><div><div class="eyebrow">大模型 API 价格 / 能力评测</div><h1>网页开发榜</h1><p>Arena Code · WebDev Overall</p></div><a href="./">← API 价格</a></header>
+<p class="meta" id="meta" role="status">正在载入 Arena 数据…</p>
+<section class="updates" aria-label="官方网页补充条目">
+ <div class="update"><div class="update-line"><span class="tag">AutoEval</span><b>GPT‑6.3 Astra (Max)</b><strong>1,829</strong></div><p>Arena 官方发布的预估分，不作为下方投票名次。</p></div>
+ <div class="update"><div class="update-line"><span class="tag">官网 #13</span><b>MAI-Code-2.1</b><strong>1,727</strong></div><p>已在官方网页列出，尚未收录于下方公开快照。</p></div>
 </section>
-<section class="rank" aria-labelledby="rank-title">
- <h2 id="rank-title">模型目录</h2><p class="sub" id="counts" role="status"></p>
- <div class="filters"><input type="search" id="query" aria-label="搜索模型" placeholder="搜模型，例如 GPT-6.2 Sol"><select id="sort" aria-label="排序"><option value="score">按能力分</option><option value="cost">按 AA 任务成本</option><option value="new">型号顺序</option></select></div>
- <div class="table"><table><thead><tr><th>模型 / 厂商</th><th>AA 分</th><th>AA 任务成本</th><th>输入 / 输出</th></tr></thead><tbody id="rows"></tbody></table></div>
- <div class="pager"><button type="button" id="prev">上一页</button><span id="pages"></span><button type="button" id="next">下一页</button></div>
+<section class="panel" aria-labelledby="title">
+ <div class="toolbar"><div><h2 id="title">正式投票榜</h2><p class="hint">横条为 Arena 分，细线为置信区间。横轴截断，起点不是 0。</p></div><input id="query" placeholder="搜索模型或厂商" aria-label="搜索模型或厂商" type="search"></div>
+ <div class="grid head" aria-hidden="true"><span>排名</span><span>模型</span><span id="ticks" class="ticks"></span><span class="num">Arena 分</span></div>
+ <div id="rows" aria-label="模型排行榜"></div>
+ <div class="footer"><p id="count" class="hint" aria-live="polite"></p><button type="button" id="more" hidden>查看全部</button></div>
 </section>
-<details><summary>价格与评测口径</summary><p>输入 / 输出为美元每百万 Token：明确匹配时显示本站 OpenRouter 报价；AA 独有型号显示 AA 上报报价，逐行标明。AA 任务成本对应其综合评测题集，不代表你的实际账单。</p><p>没有可显示的评测时保留模型，缺失分数不当作零，也不用旧型号或 Arena 分数代替。</p></details>
-</main><script type="module" src="./aa.js"></script></body></html>
+<p class="sources"><a href="https://arena.ai/leaderboard/code/webdev">Arena 官方网页 ↗</a> · <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest">Arena 官方公开数据 ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。图表为本站重绘，保留源数据的正式名次，不重算或混入 AA 评分。</p>
+<noscript>打开 JavaScript 可查看本站图表，或直接使用上方 Arena 官方网页。</noscript>
+</main>
+<script type="module">
+const $=id=>document.getElementById(id), nf=new Intl.NumberFormat('zh-CN',{maximumFractionDigits:0}), detail=new Intl.NumberFormat('zh-CN',{maximumFractionDigits:1});
+const e=(tag,cls,label)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(label!=null)n.textContent=label;return n};
+const orgs={openai:'OpenAI',anthropic:'Anthropic',google:'Google',alibaba:'Alibaba',minimax:'MiniMax',meta:'Meta',zai:'Z.ai',moonshot:'Kimi',deepseek:'DeepSeek',microsoft:'Microsoft',tencent:'Tencent'};
+let all=[],expanded=false;
+function render(){
+ const q=$('query').value.trim().toLowerCase(), matches=all.filter(([n,o])=>[n,o,orgs[o]].join(' ').toLowerCase().includes(q)), visible=expanded||q?matches:matches.slice(0,25);
+ const values=visible.flatMap(r=>r.slice(3,6)).filter(Number.isFinite);
+ const min=values.length?Math.floor(Math.min(...values)/50)*50:1600;
+ const max=values.length?Math.max(min+50,Math.ceil(Math.max(...values)/50)*50):1850;
+ const percentage=v=>Math.max(0,Math.min(100,(v-min)*100/(max-min)));
+ $('ticks').replaceChildren(...[0,.25,.5,.75,1].map(f=>e('span',null,nf.format(min+(max-min)*f))));
+ const nodes=visible.map(([name,org,rank,score,lo,hi,votes])=>{
+  const row=e('div','grid item'), label=e('div','model',name), track=e('div','track'), barra=e('div','bar');
+  label.append(e('small',null,orgs[org]||org||''));
+  track.setAttribute('aria-hidden','true');barra.style.width=percentage(score)+'%';track.append(barra);
+  if(Number.isFinite(lo)&&Number.isFinite(hi)){const ci=e('div','interval');ci.style.left=percentage(lo)+'%';ci.style.width=(percentage(hi)-percentage(lo))+'%';track.title='置信区间 '+detail.format(lo)+'–'+detail.format(hi)+' · '+nf.format(votes)+' 票';track.append(ci)}
+  const point=e('div','point');point.style.left=percentage(score)+'%';track.append(point);
+  const scoreCell=e('span','num',nf.format(score));scoreCell.title='源分 '+detail.format(score)+(track.title?' · '+track.title:'');
+  row.append(e('span','rank',rank),label,track,scoreCell);return row;
+ });
+ $('rows').replaceChildren(...(nodes.length?nodes:[e('p','empty','没有匹配的模型。')]));
+ $('count').textContent=q?'匹配 '+matches.length+' / '+all.length+' 条':'显示 '+visible.length+' / '+all.length+' 条';
+ $('more').hidden=!!q||all.length<=25;$('more').textContent=expanded?'收起至前 25 条':'查看全部 '+all.length+' 条';
+ $('more').setAttribute('aria-expanded',String(expanded));
+}
+try{
+ const response=await fetch('./eval-data/webdev.json');if(!response.ok)throw Error('data');
+ const snapshot=await response.json();
+ if(!Array.isArray(snapshot.rows)||!snapshot.rows.length||!snapshot.date)throw Error('snapshot');
+ all=snapshot.rows;
+ $('meta').textContent='官方公开快照 · '+snapshot.date+' · '+all.length+' 条正式记录';
+ $('query').addEventListener('input',render);$('more').addEventListener('click',()=>{expanded=!expanded;render();if(!expanded)$('title').scrollIntoView({block:'start'})});render()
+}catch{
+ $('meta').textContent='快照暂时无法载入，请刷新或查看 Arena 官方网页。';$('query').disabled=true
+}
+</script></body></html>
