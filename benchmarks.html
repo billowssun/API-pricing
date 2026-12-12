@@ -1,134 +1,21 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>能力评测 · 大模型 API 价格</title>
-<style>
-  :root {
-    --bg: #fafaf9; --fg: #1c1917; --muted: #78716c; --line: #e7e5e4;
-    --card: #fff; --hover: #f5f5f4; --accent: #0f766e; --chip: #f0efed;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0c0a09; --fg: #f5f5f4; --muted: #a8a29e; --line: #292524;
-      --card: #141210; --hover: #1c1917; --accent: #5eead4; --chip: #1c1917; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg);
-    font: 14px/1.5 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
-  main { max-width: 1040px; margin: 0 auto; padding: 40px 16px 64px; }
-  h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: -0.02em; }
-  .sub { color: var(--muted); margin: 0 0 20px; }
-  .sub b { color: var(--fg); font-weight: 500; }
-  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%;
-    background: #22c55e; margin-right: 6px; vertical-align: 1px; }
-  .dot.late { background: #f59e0b; }
-  .dot.stale { background: #ef4444; }
-
-  .tabs { display: inline-flex; gap: 2px; padding: 3px; border-radius: 10px; background: var(--chip); margin-bottom: 14px; }
-  .tab { border: 0; background: none; color: var(--muted); font: inherit; font-weight: 500;
-    padding: 6px 16px; border-radius: 8px; cursor: pointer; }
-  .tab span { font-weight: 400; font-size: 12px; margin-left: 4px; opacity: .7; }
-  .tab[aria-current=true] { background: var(--card); color: var(--fg); box-shadow: 0 1px 2px rgb(0 0 0 / .08); }
-
-  .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; }
-  input[type=search] { flex: 1 1 220px; min-width: 0; padding: 8px 12px; border-radius: 8px;
-    border: 1px solid var(--line); background: var(--card); color: var(--fg); font: inherit; outline: none; }
-  input[type=search]:focus { border-color: var(--accent); }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chip { border: 1px solid transparent; background: var(--chip); color: var(--fg); font: inherit;
-    font-size: 13px; padding: 4px 10px; border-radius: 999px; cursor: pointer; }
-  .chip[aria-pressed=true] { background: var(--fg); color: var(--bg); }
-
-  .wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
-  table { width: 100%; border-collapse: collapse; min-width: 720px; }
-  th, td { padding: 10px 14px; text-align: left; white-space: nowrap; }
-  th { font-weight: 500; color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--line);
-    cursor: pointer; user-select: none; background: var(--card); }
-  th small { font-weight: 400; opacity: .75; margin-left: 2px; }
-  th:hover { color: var(--fg); }
-  th[data-dir]::after { content: attr(data-dir); margin-left: 4px; color: var(--accent); }
-  td { border-bottom: 1px solid var(--line); }
-  tr:last-child td { border-bottom: 0; }
-  tbody tr:hover { background: var(--hover); }
-  .num { text-align: right; font-variant-numeric: tabular-nums; }
-  td.num { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 13px; }
-  .name a { color: var(--fg); text-decoration: none; font-weight: 500; }
-  .name a:hover { color: var(--accent); }
-  .new { font-size: 11px; color: var(--accent); border: 1px solid currentColor; border-radius: 4px;
-    padding: 0 4px; margin-left: 6px; vertical-align: 1px; }
-  .from { font-size: 11px; color: var(--muted); margin-right: 3px; font-family: system-ui, sans-serif; }
-  .dim { color: var(--muted); }
-  .empty { padding: 40px; text-align: center; color: var(--muted); }
-  .meta { display: none; font-size: 12px; color: var(--muted); }
-  .note { color: var(--muted); font-size: 12px; margin: 10px 2px 0; }
-  @media (max-width: 640px) {
-    main { padding-top: 24px; }
-    table { min-width: 0; }
-    th, td { padding: 10px 10px; }
-    .name { white-space: normal; }
-    .meta { display: block; }
-    .minor { display: none; }
-    .tab { padding: 6px 12px; }
-  }
-  footer { color: var(--muted); font-size: 12px; margin-top: 16px; line-height: 1.7; }
-  footer a { color: inherit; }
-
-  [hidden] { display: none !important; }
-  .nav { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
-  .nav a, details a, .meta-line a { color:var(--accent); }
-  .nav a { text-decoration:none; white-space:nowrap; font-size:13px; }
-  .meta-line { color:var(--muted); margin:0 0 12px; font-size:13px; }
-  .controls { margin-top:14px; }
-  .sort-control { display:inline-flex; gap:8px; align-items:center; }
-  .controls label { font-size:12px; color:var(--muted); }
-  select { max-width:100%; padding:8px; background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:8px; font:inherit; }
-  .pill { display:inline-block; margin-left:8px; vertical-align:2px; color:var(--muted); font-size:11px; font-weight:500; padding:1px 5px; border:1px solid var(--line); border-radius:4px; letter-spacing:0; }
-  .bench-table { min-width:460px; }
-  .bench-table th { cursor:default; text-align:right; }
-  .bench-table th:nth-child(2) { text-align:left; }
-  .bench-table td.num:first-child { width:60px; }
-  .bench-table .name { white-space:normal; font-weight:550; }
-  .bench-table .meta { display:block; font-weight:400; }
-  .bench-table .empty { white-space:normal; }
-  details { margin-top:16px; border-top:1px solid var(--line); padding-top:12px; color:var(--muted); font-size:13px; }
-  details summary { cursor:pointer; color:var(--fg); width:max-content; }
-  :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
-  @media (max-width:640px) {
-    .bench-table { min-width:0; }
-    .bench-table td.num:first-child { width:auto; }
-    .bench-table th,.bench-table td { padding:9px 7px; }
-    .bench-table th { white-space:normal; }
-    .bench-table th small { display:block; margin:0; }
-    .bench-table .name { overflow-wrap:anywhere; }
-    .nav h1 { font-size:24px; }
-  }
-</style>
-</head>
-<body>
-<main>
-  <div class="nav"><h1>大模型能力评测<span class="pill">预览</span></h1><a href="./">← API 价格</a></div>
-  <p class="sub">先看模型擅长什么，再看调用多少钱。</p>
-  <nav class="tabs" aria-label="评测维度" id="dimensions"></nav>
-  <p class="meta-line" id="benchmark"></p>
-  <div class="bar controls">
-    <input type="search" id="query" aria-label="搜索模型或厂商" placeholder="搜索模型或厂商，如 Claude、Gemini">
-    <div class="sort-control"><label for="order">排序</label><select id="order"><option value="rank">榜单名次</option><option value="input">输入价从低到高</option><option value="output">输出价从低到高</option></select></div>
-  </div>
-  <div class="wrap">
-    <table class="bench-table" aria-label="能力评测和价格">
-      <thead><tr><th scope="col">名次</th><th scope="col">模型</th><th scope="col">输入<small>美元 / M</small></th><th scope="col">输出<small>美元 / M</small></th></tr></thead>
-      <tbody id="records"><tr><td colspan="4" class="empty">加载评测中…</td></tr></tbody>
-    </table>
-  </div>
-  <p class="note" id="status" role="status"></p>
-  <details><summary>评测口径与价格说明</summary>
-    <p>评测选自 Arena 公布的人类偏好榜单，保留来源榜单名次，只展示选录模型，不重新排位、不合成总分，也不混入 AutoEval 自动评分。不同维度衡量不同任务，不能横向比较名次。</p>
-    <p>价格按完整 OpenRouter 模型 ID 匹配同站价格快照，不把旧版本分数移给新版本。High、Max 等是评测配置，不代表报价对应的推理用量。图像输入及推理 Token 可能另影响实际账单。没匹配到就显示「—」，不代表免费。</p>
-    <p>评测是标注日期的快照，尚未开启自动更新；原价格页与同步流程不变。</p>
-  </details>
-</main>
-<script type="module" src="./benchmarks.js"></script>
-</body>
-</html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>模型能力评测 · 大模型 API 价格</title><link rel="stylesheet" href="./benchmarks.css"></head>
+<body><main>
+<header><div><div class="eyebrow"><span></span> 大模型 API 价格 <span class="badge">预览</span></div><h1>模型能力评测</h1><p>不只看排名，也看同样的预算能买到什么表现。</p></div><a href="./">← API 价格</a></header>
+<nav id="boards" aria-label="评测类别"></nav>
+<p id="source" class="sub" aria-live="polite">正在加载榜单…</p>
+<section class="panel" aria-labelledby="chart-title">
+  <div class="panel-top"><div><h2 id="chart-title">能力与成本</h2><p id="chart-info" class="sub"></p></div><select id="metric" aria-label="对比维度"><option value="cost">按固定用量估算成本</option><option value="votes">按投票数对比</option></select></div>
+  <div id="plot" aria-label="模型对比图"></div>
+  <p id="selection" class="selection" aria-live="polite">点一个圆点，查看模型详情。</p>
+</section>
+<section aria-labelledby="rank-title" class="rank">
+  <div class="panel-top"><div><h2 id="rank-title">全量榜单</h2><p id="count" class="sub" role="status"></p></div></div>
+  <div class="filters"><input id="q" type="search" aria-label="搜索模型或厂商" placeholder="搜模型、厂商，例如 DeepSeek、Claude"><select id="org" aria-label="筛选厂商"><option value="">全部厂商</option></select><select id="sort" aria-label="排序"><option value="rank">按榜单名次</option><option value="score">按能力分</option><option value="cost">按估算成本</option><option value="votes">按投票数</option></select></div>
+  <div class="table"><table><thead><tr><th scope="col">名次</th><th scope="col">模型 / 厂商</th><th scope="col">Arena 分</th><th scope="col" class="wide">区间</th><th scope="col" class="wide">投票数</th><th scope="col" id="costcol">估算价</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <div class="pager"><button id="prev" type="button">上一页</button><span id="pages"></span><button id="next" type="button">下一页</button></div>
+</section>
+<details><summary>数据口径与来源</summary><p>使用 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena 官方公开数据集</a>（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）最新快照的各类别综合榜全部记录；整理了字段、显示精度和界面，不是 Artificial Analysis 的数据。分数衡量真人偏好，区间重叠时不要把名次当成确定差距。每个榜单独立，不混成总分。</p><p>估算价以本站 OpenRouter 价格快照为准：1 万输入＋2 千输出 Token，美元。不是 Arena 实际任务成本，未计缓存、图片、工具或额外推理用量。只匹配可确认的型号；没有报价的模型依然在榜单里。图片和视频不使用 Token 价格图。</p><p>这个版本读取本站的静态数据；已附同步脚本，尚未启用定时发布。</p></details>
+</main><script type="module" src="./benchmarks.js"></script></body></html>

@@ -74,4 +74,9 @@ npm run dev    # 打开 http://localhost:3000
 价格来自 OpenRouter 的路由报价，可能与厂商直连价格、国内人民币价格、批量或阶梯优惠不同，以官方账单为准。
 
 ## 能力评测预览
-`benchmarks.html` 按文本对话、网页开发、图片理解展示 Arena 人类偏好榜的选录名次，每个维度显示其来源和原始发布日期，不混排、不合成总分。记录维护于 `benchmarks-data.js`，按完整 OpenRouter ID 匹配本站文本模型价格快照。预览不新增同步任务，也不影响原价格目录。
+`benchmarks.html` 显示五个 Arena 官方 CC BY 4.0 综合榜的全部记录，保留区间和投票数。文本类使用当前价格快照估算固定 1 万输入 + 2 千输出 Token 的价格；用量只是演示口径，不是实际任务账单。
+```sh
+python -m pip install pyarrow
+python scripts/sync-arena.py
+```
+同步器下载公开数据，对每类检查记录、版本、删除异常后再写入静态快照；此预览尚未开启定时发布，不包含 Artificial Analysis 数据。
