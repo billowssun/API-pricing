@@ -80,3 +80,13 @@ python -m pip install pyarrow
 python scripts/sync-arena.py
 ```
 同步器下载公开数据，对每类检查记录、版本、删除异常后再写入静态快照；此预览尚未开启定时发布，不包含 Artificial Analysis 数据。
+
+## Artificial Analysis 接入预览
+
+公开预览显示本站 OpenRouter 价格快照与 AA 官方直达入口。不内嵌 AA 页面（官方 iframe 限制允许的域名），不复制数据到公开仓库，不用 Arena 评分替代。使用 AA 免费 API 的本机私用验证：
+
+1. 从 [Artificial Analysis 数据 API](https://artificialanalysis.ai/data-api/docs) 取得密钥，在环境里设置 `AA_API_KEY`，不要写入 Git。
+2. 运行 `node scripts/sync-aa.mjs`。脚本跟完分页、校验重复与指数版本、在仓库之外原子写入私用快照。失败保留旧文件。可用 `AA_PRIVATE_SNAPSHOT` 指定其他仓库外位置。
+3. 运行 `node scripts/serve-aa-private.mjs`，打开 `http://127.0.0.1:8765`。只监听本机、不缓存、不对外开放；没测到的型号仍留在价格目录，没法确认匹配的型号不做模糊合并。
+
+现阶段不自动把 AA 数据上传到 Vercel / GitHub。只有获得对应的对外再分发许可，才可另配发布流程，在服务端定时同步并把获准字段放在本站同源静态域名下。

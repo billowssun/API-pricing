@@ -1,21 +1,25 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>模型能力评测 · 大模型 API 价格</title><link rel="stylesheet" href="./benchmarks.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Artificial Analysis · 大模型 API 价格</title><link rel="stylesheet" href="./benchmarks.css"></head>
 <body><main>
-<header><div><div class="eyebrow"><span></span> 大模型 API 价格 <span class="badge">预览</span></div><h1>模型能力评测</h1><p>不只看排名，也看同样的预算能买到什么表现。</p></div><a href="./">← API 价格</a></header>
-<nav id="boards" aria-label="评测类别"></nav>
-<p id="source" class="sub" aria-live="polite">正在加载榜单…</p>
+<header><div><div class="eyebrow"><span></span> 大模型 API 价格 <span class="badge">AA 预览</span></div><h1>模型能力评测</h1><p>能力看 Artificial Analysis，API 报价看 OpenRouter。</p></div><a href="https://pricing.pddshop.cc/">← API 价格</a></header>
+<nav aria-label="Artificial Analysis 官方榜单" style="padding:7px 10px;gap:8px 13px">
+<a href="https://artificialanalysis.ai/models/">语言模型</a>
+<a href="https://artificialanalysis.ai/models?cost=intelligence-vs-cost-per-task">能力 / 成本图</a>
+<a href="https://artificialanalysis.ai/image/leaderboard/text-to-image">图片生成</a>
+<a href="https://artificialanalysis.ai/video/leaderboard/text-to-video">视频生成</a>
+</nav>
 <section class="panel" aria-labelledby="chart-title">
-  <div class="panel-top"><div><h2 id="chart-title">能力与成本</h2><p id="chart-info" class="sub"></p></div><select id="metric" aria-label="对比维度"><option value="cost">按固定用量估算成本</option><option value="votes">按投票数对比</option></select></div>
-  <div id="plot" aria-label="模型对比图"></div>
-  <p id="selection" class="selection" aria-live="polite">点一个圆点，查看模型详情。</p>
+ <div class="panel-top"><div><h2 id="chart-title">能力与成本</h2><p id="state" class="sub" role="status">正在检查 AA 数据…</p></div>
+ <select id="metric" aria-label="能力维度" hidden><option value="intelligence">综合能力</option><option value="coding">编程</option><option value="agentic">Agent</option><option value="engineering">工程</option></select></div>
+ <div id="plot"></div><p id="selection" class="selection"><a href="https://artificialanalysis.ai/models/gpt-6-2-sol/">GPT‑6.2 Sol · AA 官方评测 →</a></p>
 </section>
-<section aria-labelledby="rank-title" class="rank">
-  <div class="panel-top"><div><h2 id="rank-title">全量榜单</h2><p id="count" class="sub" role="status"></p></div></div>
-  <div class="filters"><input id="q" type="search" aria-label="搜索模型或厂商" placeholder="搜模型、厂商，例如 DeepSeek、Claude"><select id="org" aria-label="筛选厂商"><option value="">全部厂商</option></select><select id="sort" aria-label="排序"><option value="rank">按榜单名次</option><option value="score">按能力分</option><option value="cost">按估算成本</option><option value="votes">按投票数</option></select></div>
-  <div class="table"><table><thead><tr><th scope="col">名次</th><th scope="col">模型 / 厂商</th><th scope="col">Arena 分</th><th scope="col" class="wide">区间</th><th scope="col" class="wide">投票数</th><th scope="col" id="costcol">估算价</th></tr></thead><tbody id="rows"></tbody></table></div>
-  <div class="pager"><button id="prev" type="button">上一页</button><span id="pages"></span><button id="next" type="button">下一页</button></div>
+<section class="rank" aria-labelledby="rank-title">
+ <h2 id="rank-title">模型目录</h2><p class="sub" id="counts" role="status"></p>
+ <div class="filters"><input type="search" id="query" aria-label="搜索模型" placeholder="搜模型，例如 GPT-6.2 Sol"><select id="sort" aria-label="排序"><option value="score">按能力分</option><option value="cost">按 AA 任务成本</option><option value="new">型号顺序</option></select></div>
+ <div class="table"><table><thead><tr><th>模型 / 厂商</th><th>AA 分</th><th>AA 任务成本</th><th>输入 / 输出</th></tr></thead><tbody id="rows"></tbody></table></div>
+ <div class="pager"><button type="button" id="prev">上一页</button><span id="pages"></span><button type="button" id="next">下一页</button></div>
 </section>
-<details><summary>数据口径与来源</summary><p>使用 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena 官方公开数据集</a>（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）最新快照的各类别综合榜全部记录；整理了字段、显示精度和界面，不是 Artificial Analysis 的数据。分数衡量真人偏好，区间重叠时不要把名次当成确定差距。每个榜单独立，不混成总分。</p><p>估算价以本站 OpenRouter 价格快照为准：1 万输入＋2 千输出 Token，美元。不是 Arena 实际任务成本，未计缓存、图片、工具或额外推理用量。只匹配可确认的型号；没有报价的模型依然在榜单里。图片和视频不使用 Token 价格图。</p><p>这个版本读取本站的静态数据；已附同步脚本，尚未启用定时发布。</p></details>
-</main><script type="module" src="./benchmarks.js"></script></body></html>
+<details><summary>价格与评测口径</summary><p>输入 / 输出为美元每百万 Token：明确匹配时显示本站 OpenRouter 报价；AA 独有型号显示 AA 上报报价，逐行标明。AA 任务成本对应其综合评测题集，不代表你的实际账单。</p><p>没有可显示的评测时保留模型，缺失分数不当作零，也不用旧型号或 Arena 分数代替。</p></details>
+</main><script type="module" src="./aa.js"></script></body></html>
