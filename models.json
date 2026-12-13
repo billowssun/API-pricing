@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-12T09:37:01.064Z",
-  "checkedAt": "2026-12-12T09:37:01.064Z",
+  "updated": "2026-12-13T04:29:16.579Z",
+  "checkedAt": "2026-12-13T04:29:16.579Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-12T09:36:59.964Z"
+      "lastSeen": "2026-12-13T04:29:15.078Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-12T09:36:59.964Z"
+      "lastSeen": "2026-12-13T04:29:15.078Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -76,8 +76,8 @@
       ],
       "meta|": [
         "muse ember",
-        "muse wonder",
         "muse spark contributor",
+        "muse wonder",
         "muse spark open",
         "muse spark"
       ],
@@ -108,7 +108,8 @@
       ],
       "openai|": [
         "gpt image flare",
-        "gpt image sunburst"
+        "gpt image sunburst",
+        "gpt image"
       ],
       "qwen|": [
         "qwen image pro",
@@ -196,8 +197,8 @@
         "scribe"
       ],
       "microsoft|tts": [
-        "mai voice flash",
-        "mai voice"
+        "mai voice",
+        "mai voice flash"
       ],
       "bytedance-seed|tts": [
         "seed tts",
@@ -486,9 +487,9 @@
       "id": "moonshotai/kimi-k3",
       "name": "Kimi K3",
       "provider": "Kimi",
-      "input": 0.192,
-      "output": 15.9,
-      "cached": 0.182,
+      "input": 1.5,
+      "output": 7.5,
+      "cached": 0.15,
       "context": 1048576,
       "created": 1784215858
     },
@@ -814,6 +815,15 @@
       "input": 8,
       "imageOutput": 30,
       "created": 1793835351
+    },
+    {
+      "category": "image",
+      "id": "openai/gpt-image-2",
+      "name": "GPT Image 2",
+      "provider": "OpenAI",
+      "input": 8,
+      "imageOutput": 30,
+      "created": 1782264714
     },
     {
       "category": "image",
