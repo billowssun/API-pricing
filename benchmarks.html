@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模型对比 · 大模型 API 价格</title>
+<meta name="description" content="按任务对比主流 AI 模型的能力、API 报价和速度。查看可追溯的 Arena 评测与 OpenRouter 报价。">
+<link rel="stylesheet" href="./studio.css"></head>
+<body><nav class="top"><a class="brand" href="./"><span aria-hidden="true" class="mark">M</span>大模型 API 价格</a><div><a href="./">API 报价</a><a href="./benchmarks.html" aria-current="page">模型对比</a></div></nav>
+<main>
+<header class="intro"><div class="eyebrow"><i></i> 模型对比 / MODEL COMPARISON</div><h1>为你的任务选模型<span>。</span></h1><p>先按用途找候选，再比较能力、成本和速度。没有同口径数据的，留空，不替你猜。</p></header>
+<section aria-label="用途"><div class="tasks" id="tasks"></div><div class="sources" id="sources" aria-live="polite">正在加载数据…</div></section>
+<section class="panel" aria-labelledby="plot-title">
+ <div class="sectionhead"><div><div class="kicker">01 · 能力与取舍</div><h2 id="plot-title">看见模型之间的距离</h2><p id="plot-note"></p></div><div class="seg" aria-label="图表指标" id="chart-modes"></div></div>
+ <div class="chart" id="chart" aria-label="模型数据图"></div>
+ <details id="budget"><summary>自定义估算用量 <span id="budget-label"></span></summary><div class="budget-fields"><label>输入 Token<input type="number" id="input-units" min="0" max="10000000" step="1" value="10000" inputmode="numeric"></label><label>输出 Token<input type="number" id="output-units" min="0" max="10000000" step="1" value="2000" inputmode="numeric"></label><p>仅按 OpenRouter 标准输入、输出单价估算。实际推理、缓存、图像或工具调用会改变账单。</p></div></details>
+</section>
+<section class="panel compare" aria-labelledby="compare-title"><div class="sectionhead"><div><div class="kicker">02 · 逐项对比</div><h2 id="compare-title">我的候选 <span id="picked-count" class="pill">0 / 4</span></h2><p id="compare-note" aria-live="polite">点图上的模型，或在下方目录勾选，最多对比四款。</p></div><button id="clear" class="quiet" hidden>清空</button></div><div id="selected" class="cards"></div></section>
+<section class="panel directory" aria-labelledby="dir-title"><div class="sectionhead"><div><div class="kicker">03 · 模型目录</div><h2 id="dir-title">所有候选</h2><p id="count" aria-live="polite"></p></div><div class="seg" id="views" aria-label="目录范围"></div></div>
+<div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="query" placeholder="搜索模型或厂商，例如 Qwen、DeepSeek" aria-label="搜索模型或厂商"></label><label class="sort"><span>排序</span><select id="sort" aria-label="排序"></select></label></div>
+<div class="list-head row"><span>模型 / 厂商</span><span>Arena 分</span><span>API 报价 / 估算</span><span>对比</span></div><div id="rows"></div>
+<div class="pager" id="pager"><button id="prev">上一页</button><p id="page"></p><button id="next">下一页</button></div>
+</section>
+<footer><details><summary>数据来源与口径</summary><p>Arena 分任务发布公开快照：对话与媒体榜主要来自人类偏好投票，Agent 榜衡量任务交互体验，按源数据展示名次、配置和分数，不合并成总分。模型目录与报价来自 OpenRouter；同型号能确认才匹配，不把评测推理档位当成收费档位。目录没有分数只表示当前选用榜未覆盖。速度来自有公开样本的 OpenRouter 路由，缺值不比较。</p><p><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena 公开数据</a>（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，本站重绘） · <a href="https://openrouter.ai/docs/api/api-reference/models/list-all-models-and-their-properties">OpenRouter 目录</a></p></details></footer>
+<noscript>打开 JavaScript 可查看图表和模型对比。</noscript></main><script type="module" src="./studio.js"></script></body></html>

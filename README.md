@@ -72,3 +72,9 @@ npm run dev    # 打开 http://localhost:3000
 ## 说明
 
 价格来自 OpenRouter 的路由报价，可能与厂商直连价格、国内人民币价格、批量或阶梯优惠不同，以官方账单为准。
+
+## 模型对比
+
+首页「模型对比」进入 `benchmarks.html`。按任务看 Arena 官方公开快照（CC BY 4.0），OpenRouter 目录条目不因没有评分而隐藏。WebDev 与 Agent Coding 分开，语音只展示有来源的报价，不捏造能力榜。模型不做模糊跨代匹配；可比较同量输入 / 输出的估算成本、同榜分数差和有路由样本的速度。不是实际执行任务的账单。
+
+快照均由同域静态文件提供。更新：`python -m pip install pyarrow` 后运行 `python scripts/sync-arena.py`，随后 `node scripts/sync-studio.mjs`。未公开的路由速度保持空白，不能用其他供应商或档位填充。
