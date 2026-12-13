@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T04:29:16.579Z",
-  "checkedAt": "2026-12-13T04:29:16.579Z",
+  "updated": "2026-12-13T21:39:41.525Z",
+  "checkedAt": "2026-12-13T21:39:41.525Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-13T04:29:15.078Z"
+      "lastSeen": "2026-12-13T21:39:40.537Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-13T04:29:15.078Z"
+      "lastSeen": "2026-12-13T21:39:40.537Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -50,8 +50,8 @@
         "kimi"
       ],
       "minimax|": [
-        "minimax flash",
-        "minimax"
+        "minimax",
+        "minimax flash"
       ],
       "deepseek|": [
         "deepseek flash"
@@ -366,9 +366,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0075,
       "context": 1048576,
       "created": 1792379569
     },
