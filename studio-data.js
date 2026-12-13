@@ -14,6 +14,11 @@ const provider=k=>aliases[k]??k;
 const norm=s=>String(s??'').toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}]+/gu,'');
 const plain=s=>String(s).replace(/^[^:]+:\s+(?=\S)/,'');
 const base=s=>String(s).replace(/\s+\((?:(?:max|xhigh|high|medium|med|low|minimal|persistent|non[- ]reasoning|reasoning|thinking|no[- ]thinking)(?:\s+with\s+fallback)?)\)\s*$/i,'');
+// OpenRouter's full-date URL identifies the same October 17 snapshot as its short API ID.
+// https://openrouter.ai/deepseek/deepseek-v4.1-flash-20261017
+const verifiedAliases=new Map([
+ ['deepseek|deepseekv41flash20261017','deepseek/deepseek-v4.1-flash-1017'],
+]);
 export const amount=v=>Number.isFinite(v)&&v>=0?v:null;
 function modelAliases(m){
  const p=m.id.split('/')[0], short=m.id.split('/').slice(1).join('/');
@@ -28,6 +33,7 @@ export function joinRows(board,snapshot,catalog,priceSnapshot={},metrics={}){
  const list=catalog.filter(compatible);
  const match=new Map();
  for(const m of list)for(const k of modelAliases(m))match.set(k,match.has(k)?null:m);
+ const byId=new Map(list.map(m=>[m.id,m]));
  const used=new Set();
  function catalogFields(m){
   const p=prices.get(cat+'|'+m.id);
@@ -40,10 +46,18 @@ export function joinRows(board,snapshot,catalog,priceSnapshot={},metrics={}){
  }
  const results=[];
  for(const [n,o,r,s,lo,hi,v,license] of snapshot?.rows??[]){
-  const exact=match.get(provider(o)+'|'+norm(n));
-  const m=exact||match.get(provider(o)+'|'+norm(base(n)));
+  const key=provider(o)+'|'+norm(base(n));
+  const knownAlias=verifiedAliases.get(key);
+  // Verified aliases point only to the standard, unqualified catalog listing.
+  const m=knownAlias?byId.get(knownAlias):match.get(provider(o)+'|'+norm(n))||match.get(key);
+  const fields=m?catalogFields(m):{};
+  if(m&&knownAlias){
+   fields.standardQuote=true;
+   // A standard API route isn't the source of measurements for this Arena configuration.
+   Object.assign(fields,{latency:null,speed:null,speedProvider:null});
+  }
   if(m)used.add(m.id);
-  results.push({key:'a:'+o+':'+r+':'+n,name:n,org:PROVIDERS[o]??o,rank:r,score:s,lo,hi,votes:v,license,...(m?catalogFields(m):{})});
+  results.push({key:'a:'+o+':'+r+':'+n,name:n,org:PROVIDERS[o]??o,rank:r,score:s,lo,hi,votes:v,license,...fields});
  }
  for(const m of list)if(!used.has(m.id)){
   const o=m.id.split('/')[0];

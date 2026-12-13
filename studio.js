@@ -75,7 +75,8 @@ function renderChart(){
  }
  const pos=mode==='speed'?r=>r.speed:cost;
  const pool=rated.filter(r=>valid(pos(r))&&pos(r)>0);
- if(pool.length<2){plotEmpty('带同口径分数和'+(mode==='speed'?'速度':'报价')+'的可比模型太少。可切换到「能力分布」。');return}
+ const coverage=num(pool.length,0)+' / '+num(rated.length,0)+' 条已评分配置可上图';
+ if(pool.length<2){plotEmpty(coverage+'。可比样本太少，可切换到「能力分布」。');return}
  const W=layoutWidth<580?356:780,H=layoutWidth<580?255:298,left=44,right=W-17,top=17,bottom=H-49;
  const rawXs=pool.map(r=>mode==='speed'?pos(r):Math.log10(pos(r))), rawYs=pool.map(r=>r.score);
  const xd=mode==='speed'?nice(Math.min(...rawXs),Math.max(...rawXs),4):{l:Math.floor(Math.min(...rawXs)),h:Math.ceil(Math.max(...rawXs)),step:1};
@@ -99,12 +100,12 @@ function renderChart(){
   const px=x(mode==='speed'?pos(r):Math.log10(pos(r))), py=y(r.score);
   const guide=guides.get(r.key);
   const group=svg('g',{role:'button',tabindex:picked(r)||guide?0:-1,'aria-label':r.name+'，'+num(r.score)+' 分，'+(mode==='speed'?num(pos(r))+' Token/s':money(pos(r)))});
-  group.append(svg('title',{},r.name+' · '+num(r.score)+' 分 · '+(mode==='speed'?num(pos(r))+' Token/s':money(pos(r)))),svg('circle',{cx:px,cy:py,r:9,fill:'transparent'}),svg('circle',{class:'dot'+(picked(r)?' hit':''),cx:px,cy:py,r:picked(r)?5.5:4.1}));
+  group.append(svg('title',{},r.name+' · '+num(r.score)+' 分 · '+(mode==='speed'?num(pos(r))+' Token/s':money(pos(r))+(r.standardQuote?'（标准路由估算）':''))),svg('circle',{cx:px,cy:py,r:9,fill:'transparent'}),svg('circle',{class:'dot'+(picked(r)?' hit':''),cx:px,cy:py,r:picked(r)?5.5:4.1}));
   group.addEventListener('click',()=>select(r,'chart'));group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(r,'chart')}});root.append(group);
   if(guide)group.append(svg('circle',{cx:px,cy:py,r:8,class:'guide-dot'}),svg('text',{x:px,y:py+3.1,'text-anchor':'middle',class:'guide-num','pointer-events':'none'},guide.i));
   if(picked(r))root.append(svg('text',{class:'point-label',x:px+(px>W*.7?-8:8),y:py-8,'text-anchor':px>W*.7?'end':'start','pointer-events':'none'},r.name.length>22?r.name.slice(0,21)+'…':r.name))
  });
- const legend=el('p','chart-key');legend.append(el('b',null,pool.length+' 条可绘点'),el('span',null,'只有评分且有'+(mode==='speed'?'路由速度':'标准估算价格')+'的型号上图；其余留在目录。点选可加入对比。'));
+ const legend=el('p','chart-key');legend.append(el('b',null,coverage),el('span',null,mode==='speed'?'没有可比路由速度的配置仍可在目录查看。点选可加入对比。':'缺少报价或估算为零的配置仍可在目录查看。点选可加入对比。'));
  const gs=el('div','guides');
  for(const {r,i,label} of guides.values()){
   const b=el('button','guide');b.type='button';b.onclick=()=>select(r,'chart');
@@ -127,10 +128,11 @@ function renderCompare(){
   const stat=(label,val,delta)=>{const dd=el('dd',null,val);if(delta)dd.append(el('span','delta',delta));d.append(el('dt',null,label),dd)};
   stat('同榜能力分',t(r.score,x=>num(x)),i?diff(r.score,cs[0].score,num):null);
   if(cat()==='text'){
-   stat('估算 / 任务',t(cost(r),money),i?diff(cost(r),cost(cs[0]),money):null);
+   stat(r.standardQuote?'标准路由 / 任务':'估算 / 任务',t(cost(r),money),i?diff(cost(r),cost(cs[0]),money):null);
    stat('输出 Token/s',t(r.speed,num),i?diff(r.speed,cs[0].speed,num):null);
    stat('首 Token 秒',t(r.latency,num),i?diff(r.latency,cs[0].latency,num):null);
    if(r.speedProvider)stat('速度样本',r.speedProvider);
+   if(r.standardQuote&&valid(cost(r)))stat('报价口径','不代表评测档位的实测费用');
   }else stat('API 报价',quote(r));
   stat('原榜名次',r.rank==null?'暂无评测':'#'+r.rank);
   c.append(d);
@@ -144,7 +146,7 @@ function renderList(){
  $('page').textContent=page+' / '+n;$('pager').hidden=n<=1;$('prev').disabled=page<=1;$('next').disabled=page>=n;
  const frag=items.slice((page-1)*pageSize,page*pageSize).map(r=>{
   const row=el('div','row item'), name=el('div','name',r.name), q=quote(r), a=el('div',r.score==null?'na':'arena',r.score==null?'未评测':num(r.score));
-  name.append(el('small',null,r.org+(r.open?' · 开放权重':'')+(r.speechIO?' · '+r.speechIO:'')),el('small','quote-mini',cat()==='text'&&q!=='暂无报价'?q+' / 百万 Token':q));
+  name.append(el('small',null,r.org+(r.open?' · 开放权重':'')+(r.speechIO?' · '+r.speechIO:'')+(r.standardQuote&&valid(cost(r))?' · 标准路由报价':'')),el('small','quote-mini',cat()==='text'&&q!=='暂无报价'?q+' / 百万 Token':q));
   if(r.rank!=null)a.append(el('small',null,'#'+r.rank));
   const p=el('div','quote',q);if(cat()==='text'&&valid(cost(r)))p.append(el('small',null,'百万 Token · 估算 '+money(cost(r))+'/任务'));
   const add=el('button','pick',picked(r)?'✓':'+');add.type='button';add.dataset.row=r.key;add.setAttribute('aria-label',(picked(r)?'移除 ':'对比 ')+r.name);add.setAttribute('aria-pressed',String(picked(r)));add.onclick=()=>select(r,'row');

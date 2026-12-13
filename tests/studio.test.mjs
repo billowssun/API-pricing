@@ -30,3 +30,22 @@ test('pricing joins only known name variants; does not inherit neighboring model
  assert.equal(rows[2].modelId,b.id);
  assert.deepEqual(orderRows(rows,'','rated','cost',r=>taskCost(r,10000,2000)).map(x=>x.rank),[1,2]);
 });
+test('verified October DeepSeek alias joins only the standard quote',()=>{
+ const id='deepseek/deepseek-v4.1-flash-1017';
+ const standard={id,name:'DeepSeek: DeepSeek V4.1 Flash 1017',out:['text'],input:0.15,output:0.6};
+ const nearby=[{...standard,id:'deepseek/deepseek-v4.1-flash',input:0.05},
+               {...standard,id:id+':batch',input:0.035},{...standard,id:id+':tee',input:0.30}];
+ const name='DeepSeek-V4.1-Flash-20261017 (Max)',rank=33,score=1304;
+ const snapshot={rows:[[name,'deepseek',rank,score,1291,1310,500,'MIT']]};
+ for(const board of ['agent','coding','webdev']){
+  const rows=joinRows(board,snapshot,[standard,...nearby],{}, {[id]:{l:0.3,s:50,p:'standard'}});
+  const row=rows[0];
+  assert.equal(row.rank,rank);assert.equal(row.score,score);
+  assert.equal(row.modelId,id);assert.equal(row.standardQuote,true);
+  assert.equal(row.input,standard.input);assert.equal(row.output,standard.output);
+  assert.ok(taskCost(row,10000,2000)>0);
+  assert.equal(row.speed,null);assert.equal(row.latency,null);
+  assert.equal(rows.filter(r=>r.modelId===id).length,1);
+  assert.equal(joinRows(board,snapshot,nearby)[0].modelId,undefined);
+ }
+});
