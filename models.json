@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T21:39:41.525Z",
-  "checkedAt": "2026-12-13T21:39:41.525Z",
+  "updated": "2026-12-14T14:09:01.920Z",
+  "checkedAt": "2026-12-14T14:09:01.920Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-13T21:39:40.537Z"
+      "lastSeen": "2026-12-14T14:09:01.155Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-13T21:39:40.537Z"
+      "lastSeen": "2026-12-14T14:09:01.155Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -50,8 +50,8 @@
         "kimi"
       ],
       "minimax|": [
-        "minimax",
-        "minimax flash"
+        "minimax flash",
+        "minimax"
       ],
       "deepseek|": [
         "deepseek flash"
@@ -179,8 +179,8 @@
         "voxtral mini tts"
       ],
       "mistralai|stt": [
-        "voxtral mini transcribe",
-        "voxtral small transcribe"
+        "voxtral small transcribe",
+        "voxtral mini transcribe"
       ],
       "assemblyai|stt": [
         "universal pro"
@@ -251,6 +251,17 @@
     }
   },
   "models": [
+    {
+      "category": "text",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.003,
+      "context": 1048576,
+      "created": 1797250980
+    },
     {
       "category": "text",
       "id": "openai/gpt-6.3-astra",
@@ -366,9 +377,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.075,
-      "output": 0.3,
-      "cached": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
       "context": 1048576,
       "created": 1792379569
     },
@@ -476,7 +487,7 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "provider": "Kimi",
-      "input": 0.253,
+      "input": 0.21,
       "output": 8.1,
       "cached": 0.18,
       "context": 1048576,
@@ -657,17 +668,6 @@
       "cached": 0.2,
       "context": 1000000,
       "created": 1790094732
-    },
-    {
-      "category": "text",
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "provider": "DeepSeek",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.003,
-      "context": 1048576,
-      "created": 1792225624
     },
     {
       "category": "text",
