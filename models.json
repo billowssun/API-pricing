@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14T14:09:01.920Z",
-  "checkedAt": "2026-12-14T14:09:01.920Z",
+  "updated": "2026-12-15T13:57:34.953Z",
+  "checkedAt": "2026-12-15T13:57:34.953Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-14T14:09:01.155Z"
+      "lastSeen": "2026-12-15T13:57:34.377Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-14T14:09:01.155Z"
+      "lastSeen": "2026-12-15T13:57:34.377Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -96,7 +96,8 @@
     },
     "image": {
       "recraft|": [
-        "recraft flash"
+        "recraft flash",
+        "remove background"
       ],
       "tencent|": [],
       "bytedance-seed|": [
@@ -399,9 +400,9 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM 5.3 Flash",
       "provider": "智谱 GLM",
-      "input": 0.074,
-      "output": 0.24,
-      "cached": 0.02,
+      "input": 0.042,
+      "output": 0.184,
+      "cached": 0.041,
       "context": 1048576,
       "created": 1787752741
     },
@@ -498,9 +499,9 @@
       "id": "moonshotai/kimi-k3",
       "name": "Kimi K3",
       "provider": "Kimi",
-      "input": 1.5,
-      "output": 7.5,
-      "cached": 0.15,
+      "input": 0.192,
+      "output": 15.9,
+      "cached": 0.182,
       "context": 1048576,
       "created": 1784215858
     },
@@ -730,6 +731,14 @@
       "input": 0.25,
       "imageOutput": 30,
       "created": 1782837225
+    },
+    {
+      "category": "image",
+      "id": "recraft/remove-background",
+      "name": "Remove Background",
+      "provider": "Recraft",
+      "perImage": 0.01,
+      "created": 1796372280
     },
     {
       "category": "image",
