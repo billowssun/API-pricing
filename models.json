@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15T13:57:34.953Z",
-  "checkedAt": "2026-12-15T13:57:34.953Z",
+  "updated": "2026-12-16T08:35:38.382Z",
+  "checkedAt": "2026-12-16T08:35:38.382Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-15T13:57:34.377Z"
+      "lastSeen": "2026-12-16T08:35:37.729Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-15T13:57:34.377Z"
+      "lastSeen": "2026-12-16T08:35:37.729Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -64,7 +64,8 @@
       ],
       "qwen|": [
         "qwen max",
-        "qwen flash"
+        "qwen flash",
+        "qwen flash next"
       ],
       "x-ai|": [
         "grok"
@@ -75,8 +76,8 @@
         "seed turbo"
       ],
       "meta|": [
-        "muse ember",
         "muse spark contributor",
+        "muse ember",
         "muse wonder",
         "muse spark open",
         "muse spark"
@@ -180,15 +181,15 @@
         "voxtral mini tts"
       ],
       "mistralai|stt": [
-        "voxtral small transcribe",
-        "voxtral mini transcribe"
+        "voxtral mini transcribe",
+        "voxtral small transcribe"
       ],
       "assemblyai|stt": [
         "universal pro"
       ],
       "fish-audio|tts": [
-        "drama",
-        "s pro"
+        "s pro",
+        "drama"
       ],
       "elevenlabs|tts": [
         "eleven turbo",
@@ -202,8 +203,7 @@
         "mai voice flash"
       ],
       "bytedance-seed|tts": [
-        "seed tts",
-        "seed audio"
+        "seed tts"
       ],
       "google|stt": [
         "gemini transcribe",
@@ -223,8 +223,8 @@
         "azure llm speech"
       ],
       "qwen|stt": [
-        "qwen audio asr flash filetrans",
-        "qwen audio asr flash"
+        "qwen audio asr flash",
+        "qwen audio asr flash filetrans"
       ],
       "deepgram|tts": [
         "flux tts",
@@ -254,12 +254,45 @@
   "models": [
     {
       "category": "text",
+      "id": "qwen/qwen3.8-flash-next",
+      "name": "Qwen3.8 Flash Next",
+      "provider": "通义千问",
+      "input": 0.15,
+      "output": 0.5,
+      "cached": 0.03,
+      "context": 262144,
+      "created": 1797366751
+    },
+    {
+      "category": "text",
+      "id": "qwen/qwen4-max",
+      "name": "Qwen4 Max",
+      "provider": "通义千问",
+      "input": 1.425,
+      "output": 4.275,
+      "cached": 0.0713,
+      "context": 1000000,
+      "created": 1794795526
+    },
+    {
+      "category": "text",
+      "id": "qwen/qwen3.8-flash",
+      "name": "Qwen3.8 Flash",
+      "provider": "通义千问",
+      "input": 0.15,
+      "output": 0.47,
+      "cached": 0.016,
+      "context": 1000000,
+      "created": 1787773060
+    },
+    {
+      "category": "text",
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.003,
+      "input": 0.3,
+      "output": 1.2,
+      "cached": 0.006,
       "context": 1048576,
       "created": 1797250980
     },
@@ -309,14 +342,14 @@
     },
     {
       "category": "text",
-      "id": "meta/muse-ember",
-      "name": "Muse Ember",
+      "id": "meta/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
       "provider": "Meta",
-      "input": 0.1,
-      "output": 0.5,
-      "cached": 0.004,
+      "input": 0.07,
+      "output": 0.35,
+      "cached": 0.002,
       "context": 1048576,
-      "created": 1794247648
+      "created": 1796741635
     },
     {
       "category": "text",
@@ -400,9 +433,9 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM 5.3 Flash",
       "provider": "智谱 GLM",
-      "input": 0.042,
-      "output": 0.184,
-      "cached": 0.041,
+      "input": 0.074,
+      "output": 0.24,
+      "cached": 0.02,
       "context": 1048576,
       "created": 1787752741
     },
@@ -603,28 +636,6 @@
       "cached": 0.021,
       "context": 1048576,
       "created": 1793766031
-    },
-    {
-      "category": "text",
-      "id": "qwen/qwen4-max",
-      "name": "Qwen4 Max",
-      "provider": "通义千问",
-      "input": 1.425,
-      "output": 4.275,
-      "cached": 0.0713,
-      "context": 1000000,
-      "created": 1794795526
-    },
-    {
-      "category": "text",
-      "id": "qwen/qwen3.8-flash",
-      "name": "Qwen3.8 Flash",
-      "provider": "通义千问",
-      "input": 0.15,
-      "output": 0.47,
-      "cached": 0.016,
-      "context": 1000000,
-      "created": 1787773060
     },
     {
       "category": "text",
@@ -1101,16 +1112,6 @@
     },
     {
       "category": "speech",
-      "id": "bytedance-seed/seed-audio-1-5",
-      "name": "Seed Audio 1.5",
-      "provider": "字节跳动",
-      "kind": "tts",
-      "unitPrice": 0.15,
-      "unit": "分钟",
-      "created": 1796243905
-    },
-    {
-      "category": "speech",
       "id": "bytedance-seed/seed-tts-3-0",
       "name": "Seed-TTS 3.0",
       "provider": "字节跳动",
@@ -1141,6 +1142,16 @@
     },
     {
       "category": "speech",
+      "id": "fish-audio/s3-pro",
+      "name": "S3 Pro",
+      "provider": "Fish Audio",
+      "kind": "tts",
+      "unitPrice": 15,
+      "unit": "M 字符",
+      "created": 1796082674
+    },
+    {
+      "category": "speech",
       "id": "fish-audio/drama-3",
       "name": "Drama 3",
       "provider": "Fish Audio",
@@ -1148,16 +1159,6 @@
       "unitPrice": 10,
       "unit": "M 字符",
       "created": 1791910176
-    },
-    {
-      "category": "speech",
-      "id": "fish-audio/s2-pro",
-      "name": "S2 Pro",
-      "provider": "Fish Audio",
-      "kind": "tts",
-      "unitPrice": 15,
-      "unit": "M 字符",
-      "created": 1785353734
     },
     {
       "category": "speech",
