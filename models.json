@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T05:54:05.731Z",
-  "checkedAt": "2026-12-17T05:54:05.731Z",
+  "updated": "2026-12-17T13:08:22.708Z",
+  "checkedAt": "2026-12-17T13:08:22.708Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-17T05:54:04.861Z"
+      "lastSeen": "2026-12-17T13:08:22.042Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-17T05:54:04.861Z"
+      "lastSeen": "2026-12-17T13:08:22.043Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -198,8 +198,8 @@
         "scribe"
       ],
       "microsoft|tts": [
-        "mai voice",
-        "mai voice flash"
+        "mai voice flash",
+        "mai voice"
       ],
       "bytedance-seed|tts": [
         "seed tts"
@@ -487,9 +487,9 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "provider": "Kimi",
-      "input": 0.21,
+      "input": 0.207,
       "output": 8.1,
-      "cached": 0.18,
+      "cached": 0.155,
       "context": 1048576,
       "created": 1792778188
     },
