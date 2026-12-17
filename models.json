@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T13:08:22.708Z",
-  "checkedAt": "2026-12-17T13:08:22.708Z",
+  "updated": "2026-12-17T22:07:07.800Z",
+  "checkedAt": "2026-12-17T22:07:07.800Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-17T13:08:22.042Z"
+      "lastSeen": "2026-12-17T22:07:07.124Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-17T13:08:22.043Z"
+      "lastSeen": "2026-12-17T22:07:07.124Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -41,8 +41,8 @@
       ],
       "openai|": [
         "gpt luna",
-        "gpt sol",
         "gpt astra",
+        "gpt sol",
         "gpt terra"
       ],
       "moonshotai|": [
@@ -50,8 +50,8 @@
         "kimi"
       ],
       "minimax|": [
-        "minimax flash",
-        "minimax"
+        "minimax",
+        "minimax flash"
       ],
       "deepseek|": [
         "deepseek flash"
@@ -59,7 +59,9 @@
       "mistralai|": [
         "mistral large",
         "mistral small",
+        "mistral flash",
         "mistral medium",
+        "mistral nano",
         "pixtral large"
       ],
       "qwen|": [
@@ -198,8 +200,8 @@
         "scribe"
       ],
       "microsoft|tts": [
-        "mai voice flash",
-        "mai voice"
+        "mai voice",
+        "mai voice flash"
       ],
       "bytedance-seed|tts": [
         "seed tts"
@@ -251,6 +253,72 @@
     }
   },
   "models": [
+    {
+      "category": "text",
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "provider": "Mistral",
+      "input": 0.105,
+      "output": 0.3,
+      "cached": 0.0125,
+      "context": 1048576,
+      "created": 1797522689
+    },
+    {
+      "category": "text",
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "provider": "Mistral",
+      "input": 0.0525,
+      "output": 0.15,
+      "cached": 0.0062,
+      "context": 1048576,
+      "created": 1797522689
+    },
+    {
+      "category": "text",
+      "id": "mistralai/pixtral-large-2502",
+      "name": "Pixtral Large 2502",
+      "provider": "Mistral",
+      "input": 2,
+      "output": 6,
+      "cached": null,
+      "context": 128000,
+      "created": 1795135865
+    },
+    {
+      "category": "text",
+      "id": "mistralai/mistral-large-4-0",
+      "name": "Mistral Large 4",
+      "provider": "Mistral",
+      "input": 0.7,
+      "output": 2.1,
+      "cached": 0.07,
+      "context": 1048576,
+      "created": 1791294122
+    },
+    {
+      "category": "text",
+      "id": "mistralai/mistral-medium-3-5",
+      "name": "Mistral Medium 3.5",
+      "provider": "Mistral",
+      "input": 1.5,
+      "output": 7.5,
+      "cached": null,
+      "context": 262144,
+      "created": 1777570439
+    },
+    {
+      "category": "text",
+      "id": "mistralai/mistral-small-2603",
+      "name": "Mistral Small 4",
+      "provider": "Mistral",
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
+      "context": 262144,
+      "created": 1773695685
+    },
     {
       "category": "text",
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -369,7 +437,7 @@
       "input": 0.8,
       "output": 3.1,
       "cached": 0.05,
-      "context": 1000000,
+      "context": 1048576,
       "created": 1796311489
     },
     {
@@ -377,9 +445,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0075,
       "context": 1048576,
       "created": 1792379569
     },
@@ -536,50 +604,6 @@
       "cached": 0.0036,
       "context": 1048576,
       "created": 1790021259
-    },
-    {
-      "category": "text",
-      "id": "mistralai/pixtral-large-2502",
-      "name": "Pixtral Large 2502",
-      "provider": "Mistral",
-      "input": 2,
-      "output": 6,
-      "cached": null,
-      "context": 128000,
-      "created": 1795135865
-    },
-    {
-      "category": "text",
-      "id": "mistralai/mistral-large-4-0",
-      "name": "Mistral Large 4",
-      "provider": "Mistral",
-      "input": 0.7,
-      "output": 2.1,
-      "cached": 0.07,
-      "context": 1048576,
-      "created": 1791294122
-    },
-    {
-      "category": "text",
-      "id": "mistralai/mistral-medium-3-5",
-      "name": "Mistral Medium 3.5",
-      "provider": "Mistral",
-      "input": 1.5,
-      "output": 7.5,
-      "cached": null,
-      "context": 262144,
-      "created": 1777570439
-    },
-    {
-      "category": "text",
-      "id": "mistralai/mistral-small-2603",
-      "name": "Mistral Small 4",
-      "provider": "Mistral",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
-      "context": 262144,
-      "created": 1773695685
     },
     {
       "category": "text",
@@ -752,7 +776,7 @@
       "id": "black-forest-labs/flux-3-1-image",
       "name": "FLUX 3.1 Image",
       "provider": "FLUX",
-      "perImage": 0.0075,
+      "perImage": 0.0112,
       "created": 1796323632
     },
     {
