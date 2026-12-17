@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T21:05:18.401Z",
-  "checkedAt": "2026-12-16T21:05:18.401Z",
+  "updated": "2026-12-17T05:54:05.731Z",
+  "checkedAt": "2026-12-17T05:54:05.731Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-16T21:05:17.177Z"
+      "lastSeen": "2026-12-17T05:54:04.861Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-16T21:05:17.177Z"
+      "lastSeen": "2026-12-17T05:54:04.861Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -50,8 +50,8 @@
         "kimi"
       ],
       "minimax|": [
-        "minimax",
-        "minimax flash"
+        "minimax flash",
+        "minimax"
       ],
       "deepseek|": [
         "deepseek flash"
@@ -64,8 +64,7 @@
       ],
       "qwen|": [
         "qwen max",
-        "qwen flash",
-        "qwen flash next"
+        "qwen flash"
       ],
       "x-ai|": [
         "grok"
@@ -76,8 +75,8 @@
         "seed turbo"
       ],
       "meta|": [
-        "muse spark contributor",
         "muse ember",
+        "muse spark contributor",
         "muse wonder",
         "muse spark open",
         "muse spark"
@@ -223,8 +222,8 @@
         "azure llm speech"
       ],
       "qwen|stt": [
-        "qwen audio asr flash filetrans",
-        "qwen audio asr flash"
+        "qwen audio asr flash",
+        "qwen audio asr flash filetrans"
       ],
       "deepgram|tts": [
         "flux tts",
@@ -254,45 +253,12 @@
   "models": [
     {
       "category": "text",
-      "id": "qwen/qwen3.8-flash-next",
-      "name": "Qwen3.8 Flash Next",
-      "provider": "通义千问",
-      "input": 0.15,
-      "output": 0.5,
-      "cached": 0.03,
-      "context": 262144,
-      "created": 1797366751
-    },
-    {
-      "category": "text",
-      "id": "qwen/qwen4-max",
-      "name": "Qwen4 Max",
-      "provider": "通义千问",
-      "input": 1.425,
-      "output": 4.275,
-      "cached": 0.0713,
-      "context": 1000000,
-      "created": 1794795526
-    },
-    {
-      "category": "text",
-      "id": "qwen/qwen3.8-flash",
-      "name": "Qwen3.8 Flash",
-      "provider": "通义千问",
-      "input": 0.15,
-      "output": 0.47,
-      "cached": 0.016,
-      "context": 1000000,
-      "created": 1787773060
-    },
-    {
-      "category": "text",
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "input": 0.035,
-      "output": 0.22,
-      "cached": 0.001,
+      "input": 0.034,
+      "output": 0.46,
+      "cached": 0.009,
       "context": 1048576,
       "created": 1797250980
     },
@@ -411,9 +377,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.075,
-      "output": 0.3,
-      "cached": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
       "context": 1048576,
       "created": 1792379569
     },
@@ -636,6 +602,28 @@
       "cached": 0.021,
       "context": 1048576,
       "created": 1793766031
+    },
+    {
+      "category": "text",
+      "id": "qwen/qwen4-max",
+      "name": "Qwen4 Max",
+      "provider": "通义千问",
+      "input": 1.425,
+      "output": 4.275,
+      "cached": 0.0713,
+      "context": 1000000,
+      "created": 1794795526
+    },
+    {
+      "category": "text",
+      "id": "qwen/qwen3.8-flash",
+      "name": "Qwen3.8 Flash",
+      "provider": "通义千问",
+      "input": 0.15,
+      "output": 0.47,
+      "cached": 0.016,
+      "context": 1000000,
+      "created": 1787773060
     },
     {
       "category": "text",
