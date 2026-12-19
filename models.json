@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T22:00:18.748Z",
-  "checkedAt": "2026-12-18T22:00:18.748Z",
+  "updated": "2026-12-19T05:14:51.295Z",
+  "checkedAt": "2026-12-19T05:14:51.295Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-18T22:00:18.013Z"
+      "lastSeen": "2026-12-19T05:14:50.364Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -51,16 +51,16 @@
         "kimi"
       ],
       "minimax|": [
-        "minimax",
-        "minimax flash"
+        "minimax flash",
+        "minimax"
       ],
       "deepseek|": [
         "deepseek flash"
       ],
       "mistralai|": [
         "mistral large",
-        "mistral nano",
         "mistral flash",
+        "mistral nano",
         "mistral medium",
         "pixtral large"
       ],
@@ -223,8 +223,8 @@
         "azure llm speech"
       ],
       "qwen|stt": [
-        "qwen audio asr flash",
-        "qwen audio asr flash filetrans"
+        "qwen audio asr flash filetrans",
+        "qwen audio asr flash"
       ],
       "deepgram|tts": [
         "flux tts",
@@ -389,9 +389,9 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "input": 0.034,
+      "input": 0.15,
       "output": 0.6,
-      "cached": 0.0165,
+      "cached": 0.003,
       "context": 1048576,
       "created": 1797250980
     },
@@ -499,9 +499,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.075,
-      "output": 0.3,
-      "cached": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
       "context": 1048576,
       "created": 1792379569
     },
