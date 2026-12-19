@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T17:07:27.401Z",
-  "checkedAt": "2026-12-19T17:07:27.401Z",
+  "updated": "2026-12-19T21:20:24.715Z",
+  "checkedAt": "2026-12-19T21:20:24.715Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-19T17:07:26.251Z"
+      "lastSeen": "2026-12-19T21:20:23.816Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -433,9 +433,9 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "input": 0.15,
+      "input": 0.034,
       "output": 0.6,
-      "cached": 0.003,
+      "cached": 0.0165,
       "context": 1048576,
       "created": 1797250980
     },
