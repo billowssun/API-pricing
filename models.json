@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T21:20:24.715Z",
-  "checkedAt": "2026-12-19T21:20:24.715Z",
+  "updated": "2026-12-20T05:03:08.480Z",
+  "checkedAt": "2026-12-20T05:03:08.480Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-19T21:20:23.816Z"
+      "lastSeen": "2026-12-20T05:03:07.735Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-17T22:07:07.124Z"
+      "lastSeen": "2026-12-20T05:03:07.734Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -60,8 +60,7 @@
       "mistralai|": [
         "mistral large",
         "mistral nano",
-        "mistral flash",
-        "pixtral large"
+        "mistral flash"
       ],
       "qwen|": [
         "qwen max",
@@ -110,8 +109,7 @@
       ],
       "openai|": [
         "gpt image flare",
-        "gpt image sunburst",
-        "gpt image"
+        "gpt image sunburst"
       ],
       "qwen|": [
         "qwen image pro",
@@ -215,8 +213,7 @@
       ],
       "google|tts": [
         "gemini flash tts",
-        "gemini flash lite tts",
-        "gemini pro tts"
+        "gemini flash lite tts"
       ],
       "microsoft|stt": [
         "mai transcribe",
@@ -408,17 +405,6 @@
     },
     {
       "category": "text",
-      "id": "mistralai/pixtral-large-2502",
-      "name": "Pixtral Large 2502",
-      "provider": "Mistral",
-      "input": 2,
-      "output": 6,
-      "cached": null,
-      "context": 128000,
-      "created": 1795135865
-    },
-    {
-      "category": "text",
       "id": "mistralai/mistral-large-4-0",
       "name": "Mistral Large 4",
       "provider": "Mistral",
@@ -499,9 +485,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.075,
-      "output": 0.3,
-      "cached": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
       "context": 1048576,
       "created": 1792379569
     },
@@ -838,15 +824,6 @@
     },
     {
       "category": "image",
-      "id": "openai/gpt-image-2",
-      "name": "GPT Image 2",
-      "provider": "OpenAI",
-      "input": 8,
-      "imageOutput": 30,
-      "created": 1782264714
-    },
-    {
-      "category": "image",
       "id": "qwen/qwen-image-2.1-turbo",
       "name": "Qwen Image 2.1 Turbo",
       "provider": "通义千问",
@@ -1159,16 +1136,6 @@
       "unitPrice": 10,
       "unit": "M 字符",
       "created": 1791910176
-    },
-    {
-      "category": "speech",
-      "id": "google/gemini-2.5-pro-tts",
-      "name": "Gemini 2.5 Pro TTS",
-      "provider": "Google",
-      "kind": "tts",
-      "input": 1,
-      "output": 20,
-      "created": 1795135870
     },
     {
       "category": "speech",
