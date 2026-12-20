@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T05:03:08.480Z",
-  "checkedAt": "2026-12-20T05:03:08.480Z",
+  "updated": "2026-12-20T12:19:48.784Z",
+  "checkedAt": "2026-12-20T12:19:48.784Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-20T05:03:07.735Z"
+      "lastSeen": "2026-12-20T12:19:48.072Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-20T05:03:07.734Z"
+      "lastSeen": "2026-12-20T12:19:48.072Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -59,8 +59,8 @@
       ],
       "mistralai|": [
         "mistral large",
-        "mistral nano",
-        "mistral flash"
+        "mistral flash",
+        "mistral nano"
       ],
       "qwen|": [
         "qwen max",
@@ -518,9 +518,9 @@
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "provider": "Amazon Ergo",
-      "input": 0.78,
-      "output": 2.34,
-      "cached": 0.0257,
+      "input": 1,
+      "output": 3,
+      "cached": 0.03,
       "context": 1048576,
       "created": 1796147413
     },
