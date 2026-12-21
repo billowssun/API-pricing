@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T21:38:08.625Z",
-  "checkedAt": "2026-12-20T21:38:08.625Z",
+  "updated": "2026-12-21T05:42:27.570Z",
+  "checkedAt": "2026-12-21T05:42:27.570Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-20T21:38:07.976Z"
+      "lastSeen": "2026-12-21T05:42:26.282Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-20T21:38:07.976Z"
+      "lastSeen": "2026-12-21T05:42:26.282Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -32,8 +32,8 @@
       ],
       "anthropic|": [
         "claude opus",
-        "claude fable",
         "claude sonnet",
+        "claude fable",
         "claude haiku"
       ],
       "z-ai|": [
@@ -88,6 +88,7 @@
       "xiaomi|": [
         "mimo flash",
         "mimo pro",
+        "mimo pro ultraspeed",
         "mimo flash mopd"
       ],
       "amazon|": [
@@ -419,9 +420,9 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "input": 0.034,
-      "output": 0.6,
-      "cached": 0.0165,
+      "input": 0.032,
+      "output": 0.35,
+      "cached": 0.0089,
       "context": 1048576,
       "created": 1797250980
     },
@@ -485,9 +486,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.075,
-      "output": 0.3,
-      "cached": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.015,
       "context": 1048576,
       "created": 1792379569
     },
@@ -556,6 +557,17 @@
       "cached": 0.05,
       "context": 1048576,
       "created": 1795456634
+    },
+    {
+      "category": "text",
+      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "name": "MiMo-V2.6-Pro-UltraSpeed",
+      "provider": "Xiaomi",
+      "input": 4.35,
+      "output": 8.7,
+      "cached": 0.036,
+      "context": 1048576,
+      "created": 1790021267
     },
     {
       "category": "text",
@@ -1159,6 +1171,16 @@
     },
     {
       "category": "speech",
+      "id": "elevenlabs/scribe-v3",
+      "name": "Scribe v3",
+      "provider": "ElevenLabs",
+      "kind": "stt",
+      "unitPrice": 0.00333,
+      "unit": "分钟",
+      "created": 1794513018
+    },
+    {
+      "category": "speech",
       "id": "x-ai/grok-stt-2.0",
       "name": "Grok STT 2.0",
       "provider": "xAI",
@@ -1236,16 +1258,6 @@
       "unitPrice": 40,
       "unit": "M 字符",
       "created": 1791386280
-    },
-    {
-      "category": "speech",
-      "id": "elevenlabs/scribe-v2",
-      "name": "Scribe v2",
-      "provider": "ElevenLabs",
-      "kind": "stt",
-      "unitPrice": 0.00367,
-      "unit": "分钟",
-      "created": 1791386190
     },
     {
       "category": "speech",
