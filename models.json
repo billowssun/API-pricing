@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T05:42:27.570Z",
-  "checkedAt": "2026-12-21T05:42:27.570Z",
+  "updated": "2026-12-21T15:26:10.510Z",
+  "checkedAt": "2026-12-21T15:26:10.510Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-21T05:42:26.282Z"
+      "lastSeen": "2026-12-21T15:26:09.759Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-21T05:42:26.282Z"
+      "lastSeen": "2026-12-21T15:26:09.759Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -58,8 +58,8 @@
         "deepseek flash"
       ],
       "mistralai|": [
-        "mistral large",
         "mistral flash",
+        "mistral large",
         "mistral nano"
       ],
       "qwen|": [
@@ -88,7 +88,6 @@
       "xiaomi|": [
         "mimo flash",
         "mimo pro",
-        "mimo pro ultraspeed",
         "mimo flash mopd"
       ],
       "amazon|": [
@@ -420,9 +419,9 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "input": 0.032,
-      "output": 0.35,
-      "cached": 0.0089,
+      "input": 0.034,
+      "output": 0.6,
+      "cached": 0.0165,
       "context": 1048576,
       "created": 1797250980
     },
@@ -486,9 +485,9 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0075,
       "context": 1048576,
       "created": 1792379569
     },
@@ -530,9 +529,9 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "provider": "Kimi",
-      "input": 0.207,
-      "output": 8.1,
-      "cached": 0.155,
+      "input": 0.2298,
+      "output": 8.991,
+      "cached": 0.1721,
       "context": 1048576,
       "created": 1792778188
     },
@@ -557,17 +556,6 @@
       "cached": 0.05,
       "context": 1048576,
       "created": 1795456634
-    },
-    {
-      "category": "text",
-      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
-      "name": "MiMo-V2.6-Pro-UltraSpeed",
-      "provider": "Xiaomi",
-      "input": 4.35,
-      "output": 8.7,
-      "cached": 0.036,
-      "context": 1048576,
-      "created": 1790021267
     },
     {
       "category": "text",
