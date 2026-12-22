@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T15:26:10.510Z",
-  "checkedAt": "2026-12-21T15:26:10.510Z",
+  "updated": "2026-12-22T00:38:20.096Z",
+  "checkedAt": "2026-12-22T00:38:20.096Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-21T15:26:09.759Z"
+      "lastSeen": "2026-12-22T00:38:18.456Z"
     },
     "xiaomi": {
       "name": "Xiaomi",
@@ -12,7 +12,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-21T15:26:09.759Z"
+      "lastSeen": "2026-12-22T00:38:18.456Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -33,8 +33,8 @@
       "anthropic|": [
         "claude opus",
         "claude sonnet",
-        "claude fable",
-        "claude haiku"
+        "claude haiku",
+        "claude fable"
       ],
       "z-ai|": [
         "glm",
@@ -77,8 +77,8 @@
       "meta|": [
         "muse ember",
         "muse wonder",
-        "muse spark open",
         "muse spark",
+        "muse spark open",
         "muse glimmer"
       ],
       "tencent|": [
@@ -88,6 +88,7 @@
       "xiaomi|": [
         "mimo flash",
         "mimo pro",
+        "mimo pro ultraspeed",
         "mimo flash mopd"
       ],
       "amazon|": [
@@ -105,7 +106,8 @@
         "seedream flash"
       ],
       "minimax|": [
-        "minimax h image"
+        "minimax h image",
+        "minimax h image highspeed"
       ],
       "openai|": [
         "gpt image flare",
@@ -175,8 +177,7 @@
         "assemblyai tts"
       ],
       "mistralai|tts": [
-        "voxtral tts",
-        "voxtral mini tts"
+        "voxtral tts"
       ],
       "mistralai|stt": [
         "voxtral mini transcribe",
@@ -191,7 +192,7 @@
       ],
       "elevenlabs|tts": [
         "eleven turbo",
-        "eleven"
+        "eleven flash"
       ],
       "elevenlabs|stt": [
         "scribe"
@@ -249,6 +250,94 @@
     }
   },
   "models": [
+    {
+      "category": "text",
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "input": 8,
+      "output": 40,
+      "cached": 0.4,
+      "context": 1050000,
+      "created": 1796996550
+    },
+    {
+      "category": "text",
+      "id": "openai/gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "input": 2,
+      "output": 10,
+      "cached": 0.1,
+      "context": 1050000,
+      "created": 1794938371
+    },
+    {
+      "category": "text",
+      "id": "openai/gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "input": 1,
+      "output": 5,
+      "cached": 0.05,
+      "context": 1050000,
+      "created": 1793038409
+    },
+    {
+      "category": "text",
+      "id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "input": 0.1,
+      "output": 0.5,
+      "cached": 0.01,
+      "context": 1050000,
+      "created": 1790100786
+    },
+    {
+      "category": "text",
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "input": 4,
+      "output": 20,
+      "cached": 0.2,
+      "context": 1000000,
+      "created": 1797877359
+    },
+    {
+      "category": "text",
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "input": 2,
+      "output": 10,
+      "cached": 0.1,
+      "context": 1000000,
+      "created": 1797877358
+    },
+    {
+      "category": "text",
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "input": 8,
+      "output": 40,
+      "cached": 0.2,
+      "context": 1000000,
+      "created": 1794253781
+    },
+    {
+      "category": "text",
+      "id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "input": 0.1,
+      "output": 0.5,
+      "cached": 0.01,
+      "context": 1000000,
+      "created": 1791397883
+    },
     {
       "category": "text",
       "id": "meta/muse-glimmer-1.5",
@@ -420,54 +509,10 @@
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
       "input": 0.034,
-      "output": 0.6,
-      "cached": 0.0165,
+      "output": 0.46,
+      "cached": 0.009,
       "context": 1048576,
       "created": 1797250980
-    },
-    {
-      "category": "text",
-      "id": "openai/gpt-6.3-astra",
-      "name": "GPT-6.3 Astra",
-      "provider": "OpenAI",
-      "input": 8,
-      "output": 40,
-      "cached": 0.4,
-      "context": 1050000,
-      "created": 1796996550
-    },
-    {
-      "category": "text",
-      "id": "openai/gpt-6.2-sol",
-      "name": "GPT-6.2 Sol",
-      "provider": "OpenAI",
-      "input": 2,
-      "output": 10,
-      "cached": 0.1,
-      "context": 1050000,
-      "created": 1794938371
-    },
-    {
-      "category": "text",
-      "id": "openai/gpt-6.1-terra",
-      "name": "GPT-6.1 Terra",
-      "provider": "OpenAI",
-      "input": 1,
-      "output": 5,
-      "cached": 0.05,
-      "context": 1050000,
-      "created": 1793038409
-    },
-    {
-      "category": "text",
-      "id": "openai/gpt-6-luna",
-      "name": "GPT-6 Luna",
-      "provider": "OpenAI",
-      "input": 0.1,
-      "output": 0.5,
-      "cached": 0.01,
-      "context": 1050000,
-      "created": 1790100786
     },
     {
       "category": "text",
@@ -507,9 +552,9 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM 5.3 Flash",
       "provider": "智谱 GLM",
-      "input": 0.042,
-      "output": 0.184,
-      "cached": 0.041,
+      "input": 0.11,
+      "output": 0.6,
+      "cached": 0.02,
       "context": 1048576,
       "created": 1787752741
     },
@@ -556,6 +601,17 @@
       "cached": 0.05,
       "context": 1048576,
       "created": 1795456634
+    },
+    {
+      "category": "text",
+      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "name": "MiMo-V2.6-Pro-UltraSpeed",
+      "provider": "Xiaomi",
+      "input": 4.35,
+      "output": 8.7,
+      "cached": 0.036,
+      "context": 1048576,
+      "created": 1790021267
     },
     {
       "category": "text",
@@ -622,50 +678,6 @@
       "cached": 0.016,
       "context": 1000000,
       "created": 1787773060
-    },
-    {
-      "category": "text",
-      "id": "anthropic/claude-fable-5.2",
-      "name": "Claude Fable 5.2",
-      "provider": "Anthropic",
-      "input": 8,
-      "output": 40,
-      "cached": 0.2,
-      "context": 1000000,
-      "created": 1794253781
-    },
-    {
-      "category": "text",
-      "id": "anthropic/claude-haiku-5.5",
-      "name": "Claude Haiku 5.5",
-      "provider": "Anthropic",
-      "input": 0.1,
-      "output": 0.5,
-      "cached": 0.01,
-      "context": 1000000,
-      "created": 1791397883
-    },
-    {
-      "category": "text",
-      "id": "anthropic/claude-sonnet-5.5",
-      "name": "Claude Sonnet 5.5",
-      "provider": "Anthropic",
-      "input": 2,
-      "output": 10,
-      "cached": 0.1,
-      "context": 1000000,
-      "created": 1790618686
-    },
-    {
-      "category": "text",
-      "id": "anthropic/claude-opus-5.5",
-      "name": "Claude Opus 5.5",
-      "provider": "Anthropic",
-      "input": 4,
-      "output": 20,
-      "cached": 0.2,
-      "context": 1000000,
-      "created": 1790094732
     },
     {
       "category": "text",
@@ -794,6 +806,15 @@
       "provider": "字节跳动",
       "perImage": 0.018,
       "created": 1790889880
+    },
+    {
+      "category": "image",
+      "id": "minimax/minimax-h3-image-highspeed",
+      "name": "MiniMax H3 Image Highspeed",
+      "provider": "MiniMax",
+      "input": 2.3,
+      "imageOutput": 7.6,
+      "created": 1794363447
     },
     {
       "category": "image",
@@ -1009,6 +1030,36 @@
     },
     {
       "category": "speech",
+      "id": "mistralai/voxtral-mini-tts-3-0",
+      "name": "Voxtral TTS 3",
+      "provider": "Mistral",
+      "kind": "tts",
+      "unitPrice": 13,
+      "unit": "M 字符",
+      "created": 1792512813
+    },
+    {
+      "category": "speech",
+      "id": "mistralai/voxtral-small-transcribe-3-1",
+      "name": "Voxtral Small Transcribe 3.1",
+      "provider": "Mistral",
+      "kind": "stt",
+      "unitPrice": 0.004,
+      "unit": "分钟",
+      "created": 1797884975
+    },
+    {
+      "category": "speech",
+      "id": "mistralai/voxtral-mini-transcribe-3-1",
+      "name": "Voxtral Mini Transcribe 3.1",
+      "provider": "Mistral",
+      "kind": "stt",
+      "unitPrice": 0.0035,
+      "unit": "分钟",
+      "created": 1797884973
+    },
+    {
+      "category": "speech",
       "id": "qwen/qwen-audio-3.1-asr-flash-filetrans",
       "name": "Qwen-Audio-3.1-ASR Flash Filetrans",
       "provider": "通义千问",
@@ -1179,46 +1230,6 @@
     },
     {
       "category": "speech",
-      "id": "mistralai/voxtral-mini-tts-3-0",
-      "name": "Voxtral TTS 3",
-      "provider": "Mistral",
-      "kind": "tts",
-      "unitPrice": 13,
-      "unit": "M 字符",
-      "created": 1792512813
-    },
-    {
-      "category": "speech",
-      "id": "mistralai/voxtral-mini-tts-2603",
-      "name": "Voxtral Mini TTS",
-      "provider": "Mistral",
-      "kind": "tts",
-      "unitPrice": 16,
-      "unit": "M 字符",
-      "created": 1776571337
-    },
-    {
-      "category": "speech",
-      "id": "mistralai/voxtral-small-transcribe-3-0",
-      "name": "Voxtral Small Transcribe 3",
-      "provider": "Mistral",
-      "kind": "stt",
-      "unitPrice": 0.004,
-      "unit": "分钟",
-      "created": 1792512812
-    },
-    {
-      "category": "speech",
-      "id": "mistralai/voxtral-mini-transcribe-3-0",
-      "name": "Voxtral Mini Transcribe 3",
-      "provider": "Mistral",
-      "kind": "stt",
-      "unitPrice": 0.0035,
-      "unit": "分钟",
-      "created": 1792512796
-    },
-    {
-      "category": "speech",
       "id": "assemblyai/universal-3-6-pro",
       "name": "Universal-3.6 Pro",
       "provider": "AssemblyAI",
@@ -1229,16 +1240,6 @@
     },
     {
       "category": "speech",
-      "id": "elevenlabs/eleven-v4",
-      "name": "Eleven v4",
-      "provider": "ElevenLabs",
-      "kind": "tts",
-      "unitPrice": 80,
-      "unit": "M 字符",
-      "created": 1791386285
-    },
-    {
-      "category": "speech",
       "id": "elevenlabs/eleven-v4-turbo",
       "name": "Eleven v4 Turbo",
       "provider": "ElevenLabs",
@@ -1246,6 +1247,16 @@
       "unitPrice": 40,
       "unit": "M 字符",
       "created": 1791386280
+    },
+    {
+      "category": "speech",
+      "id": "elevenlabs/eleven-flash-v2.5",
+      "name": "Eleven Flash v2.5",
+      "provider": "ElevenLabs",
+      "kind": "tts",
+      "unitPrice": 40,
+      "unit": "M 字符",
+      "created": 1791386250
     },
     {
       "category": "speech",
