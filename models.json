@@ -1,18 +1,14 @@
 {
-  "updated": "2026-12-23T06:02:03.670Z",
-  "checkedAt": "2026-12-23T06:02:03.670Z",
+  "updated": "2026-12-23T13:51:08.753Z",
+  "checkedAt": "2026-12-23T13:51:08.753Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-23T06:02:03.141Z"
-    },
-    "xiaomi": {
-      "name": "Xiaomi",
-      "lastSeen": "2026-11-23T07:40:52.801Z"
+      "lastSeen": "2026-12-23T13:51:07.774Z"
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-23T06:02:03.140Z"
+      "lastSeen": "2026-12-23T13:51:07.774Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -198,8 +194,8 @@
         "scribe"
       ],
       "microsoft|tts": [
-        "mai voice flash",
-        "mai voice"
+        "mai voice",
+        "mai voice flash"
       ],
       "bytedance-seed|tts": [
         "seed tts",
