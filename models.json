@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-24T06:07:28.649Z",
-  "checkedAt": "2026-12-24T13:55:10.945Z",
+  "checkedAt": "2026-12-24T22:56:55.499Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-24T13:55:10.258Z"
+      "lastSeen": "2026-12-24T22:56:54.907Z"
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-24T13:55:10.257Z"
+      "lastSeen": "2026-12-24T22:56:54.907Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
