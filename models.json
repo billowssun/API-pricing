@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-23T13:51:08.753Z",
-  "checkedAt": "2026-12-23T22:57:52.400Z",
+  "updated": "2026-12-24T06:07:28.649Z",
+  "checkedAt": "2026-12-24T06:07:28.649Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-23T22:57:51.336Z"
+      "lastSeen": "2026-12-24T06:07:27.391Z"
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-23T22:57:51.336Z"
+      "lastSeen": "2026-12-24T06:07:27.391Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -109,8 +109,8 @@
         "gpt image sunburst"
       ],
       "qwen|": [
-        "qwen image pro",
         "qwen image turbo",
+        "qwen image pro",
         "qwen image"
       ],
       "black-forest-labs|": [
@@ -222,8 +222,8 @@
         "qwen audio asr flash filetrans"
       ],
       "deepgram|tts": [
-        "flux tts",
-        "aura"
+        "aura",
+        "flux tts"
       ],
       "openai|stt": [
         "whisper large turbo",
