@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-25T06:01:56.729Z",
-  "checkedAt": "2026-12-25T06:01:56.729Z",
+  "updated": "2026-12-25T13:49:44.399Z",
+  "checkedAt": "2026-12-25T13:49:44.399Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-25T06:01:56.177Z"
+      "lastSeen": "2026-12-25T13:49:43.871Z"
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-25T06:01:56.177Z"
+      "lastSeen": "2026-12-25T13:49:43.871Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -188,7 +188,7 @@
       ],
       "elevenlabs|tts": [
         "eleven turbo",
-        "eleven flash"
+        "eleven"
       ],
       "elevenlabs|stt": [
         "scribe"
@@ -1246,6 +1246,16 @@
     },
     {
       "category": "speech",
+      "id": "elevenlabs/eleven-v4",
+      "name": "Eleven v4",
+      "provider": "ElevenLabs",
+      "kind": "tts",
+      "unitPrice": 80,
+      "unit": "M 字符",
+      "created": 1791386285
+    },
+    {
+      "category": "speech",
       "id": "elevenlabs/eleven-v4-turbo",
       "name": "Eleven v4 Turbo",
       "provider": "ElevenLabs",
@@ -1253,16 +1263,6 @@
       "unitPrice": 40,
       "unit": "M 字符",
       "created": 1791386280
-    },
-    {
-      "category": "speech",
-      "id": "elevenlabs/eleven-flash-v2.5",
-      "name": "Eleven Flash v2.5",
-      "provider": "ElevenLabs",
-      "kind": "tts",
-      "unitPrice": 40,
-      "unit": "M 字符",
-      "created": 1791386250
     },
     {
       "category": "speech",
