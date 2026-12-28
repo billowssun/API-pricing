@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-27T22:17:49.868Z",
-  "checkedAt": "2026-12-27T22:17:49.868Z",
+  "updated": "2026-12-28T06:38:14.459Z",
+  "checkedAt": "2026-12-28T06:38:14.459Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-27T22:17:49.125Z"
+      "lastSeen": "2026-12-28T06:38:13.716Z"
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-27T22:17:49.125Z"
+      "lastSeen": "2026-12-28T06:38:13.716Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -110,16 +110,15 @@
       ],
       "qwen|": [
         "qwen image turbo",
-        "qwen image pro",
-        "qwen image"
+        "qwen image",
+        "qwen image pro"
       ],
       "black-forest-labs|": [
-        "flux image klein",
-        "flux image"
+        "flux image",
+        "flux image klein"
       ],
       "google|": [
-        "nano banana",
-        "nano banana lite"
+        "nano banana"
       ],
       "microsoft|": [
         "mai image flash",
@@ -717,15 +716,6 @@
       "input": 1.5,
       "imageOutput": 30,
       "created": 1796749366
-    },
-    {
-      "category": "image",
-      "id": "google/gemini-3.1-flash-lite-image",
-      "name": "Nano Banana 2 Lite",
-      "provider": "Google",
-      "input": 0.25,
-      "imageOutput": 30,
-      "created": 1782837225
     },
     {
       "category": "image",
