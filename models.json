@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-29T07:10:14.714Z",
-  "checkedAt": "2026-12-29T07:10:14.714Z",
+  "updated": "2026-12-29T19:58:45.855Z",
+  "checkedAt": "2026-12-29T19:58:45.855Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
-      "lastSeen": "2026-12-29T07:10:14.165Z"
+      "lastSeen": "2026-12-29T19:58:45.271Z"
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-29T07:10:14.165Z"
+      "lastSeen": "2026-12-29T19:58:45.270Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -171,8 +171,8 @@
         "assemblyai tts"
       ],
       "mistralai|tts": [
-        "voxtral tts",
-        "voxtral mini tts"
+        "voxtral mini tts",
+        "voxtral tts"
       ],
       "mistralai|stt": [
         "voxtral mini transcribe",
@@ -193,8 +193,8 @@
         "scribe"
       ],
       "microsoft|tts": [
-        "mai voice flash",
-        "mai voice"
+        "mai voice",
+        "mai voice flash"
       ],
       "bytedance-seed|tts": [
         "seed tts",
@@ -221,8 +221,8 @@
         "qwen audio asr flash filetrans"
       ],
       "deepgram|tts": [
-        "flux tts",
-        "aura"
+        "aura",
+        "flux tts"
       ],
       "openai|stt": [
         "whisper large turbo",
