@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T19:58:45.855Z",
-  "checkedAt": "2026-12-29T19:58:45.855Z",
+  "updated": "2026-12-30T06:31:40.699Z",
+  "checkedAt": "2026-12-30T06:31:40.699Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
@@ -8,7 +8,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-29T19:58:45.270Z"
+      "lastSeen": "2026-12-30T06:31:40.151Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -97,8 +97,8 @@
       ],
       "tencent|": [],
       "bytedance-seed|": [
-        "seedream",
-        "seedream flash"
+        "seedream flash",
+        "seedream"
       ],
       "minimax|": [
         "minimax h image",
