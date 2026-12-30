@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T06:31:40.699Z",
-  "checkedAt": "2026-12-30T06:31:40.699Z",
+  "updated": "2026-12-30T19:33:59.509Z",
+  "checkedAt": "2026-12-30T19:33:59.509Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
@@ -8,7 +8,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-30T06:31:40.151Z"
+      "lastSeen": "2026-12-30T19:33:58.658Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -115,7 +115,8 @@
       ],
       "black-forest-labs|": [
         "flux image",
-        "flux image klein"
+        "flux image klein",
+        "flux klein b"
       ],
       "google|": [
         "nano banana"
@@ -193,8 +194,8 @@
         "scribe"
       ],
       "microsoft|tts": [
-        "mai voice",
-        "mai voice flash"
+        "mai voice flash",
+        "mai voice"
       ],
       "bytedance-seed|tts": [
         "seed tts",
@@ -748,6 +749,14 @@
       "provider": "FLUX",
       "perImage": 0.008,
       "created": 1792083863
+    },
+    {
+      "category": "image",
+      "id": "black-forest-labs/flux.2-klein-4b",
+      "name": "FLUX.2 Klein 4B",
+      "provider": "FLUX",
+      "perImage": 0.0143,
+      "created": 1768429228
     },
     {
       "category": "image",
