@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T06:24:48.041Z",
-  "checkedAt": "2026-12-31T06:24:48.041Z",
+  "updated": "2026-12-31T19:52:09.396Z",
+  "checkedAt": "2026-12-31T19:52:09.396Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
@@ -8,7 +8,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-31T06:24:47.098Z"
+      "lastSeen": "2026-12-31T19:52:08.727Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -97,8 +97,8 @@
       ],
       "tencent|": [],
       "bytedance-seed|": [
-        "seedream flash",
-        "seedream"
+        "seedream",
+        "seedream flash"
       ],
       "minimax|": [
         "minimax h image",
@@ -118,7 +118,8 @@
         "flux image klein"
       ],
       "google|": [
-        "nano banana"
+        "nano banana",
+        "nano banana lite"
       ],
       "microsoft|": [
         "mai image flash",
@@ -718,6 +719,15 @@
     },
     {
       "category": "image",
+      "id": "google/gemini-3.1-flash-lite-image",
+      "name": "Nano Banana 2 Lite",
+      "provider": "Google",
+      "input": 0.25,
+      "imageOutput": 30,
+      "created": 1782837225
+    },
+    {
+      "category": "image",
       "id": "recraft/remove-background",
       "name": "Remove Background",
       "provider": "Recraft",
@@ -737,7 +747,7 @@
       "id": "black-forest-labs/flux-3-1-image",
       "name": "FLUX 3.1 Image",
       "provider": "FLUX",
-      "perImage": 0.0112,
+      "perImage": 0.015,
       "created": 1796323632
     },
     {
