@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T19:33:59.509Z",
-  "checkedAt": "2026-12-30T19:33:59.509Z",
+  "updated": "2026-12-31T06:24:48.041Z",
+  "checkedAt": "2026-12-31T06:24:48.041Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
@@ -8,7 +8,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-30T19:33:58.658Z"
+      "lastSeen": "2026-12-31T06:24:47.098Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -115,8 +115,7 @@
       ],
       "black-forest-labs|": [
         "flux image",
-        "flux image klein",
-        "flux klein b"
+        "flux image klein"
       ],
       "google|": [
         "nano banana"
@@ -206,8 +205,7 @@
         "chirp"
       ],
       "fish-audio|stt": [
-        "transcribe pro",
-        "transcribe"
+        "transcribe pro"
       ],
       "google|tts": [
         "gemini flash tts",
@@ -752,14 +750,6 @@
     },
     {
       "category": "image",
-      "id": "black-forest-labs/flux.2-klein-4b",
-      "name": "FLUX.2 Klein 4B",
-      "provider": "FLUX",
-      "perImage": 0.0143,
-      "created": 1768429228
-    },
-    {
-      "category": "image",
       "id": "microsoft/mai-image-2.7-flash",
       "name": "MAI-Image-2.7 Flash",
       "provider": "Microsoft",
@@ -1162,16 +1152,6 @@
       "unitPrice": 0.006,
       "unit": "分钟",
       "created": 1790278301
-    },
-    {
-      "category": "speech",
-      "id": "fish-audio/transcribe-1",
-      "name": "Transcribe 1",
-      "provider": "Fish Audio",
-      "kind": "stt",
-      "unitPrice": 0.006,
-      "unit": "分钟",
-      "created": 1785353735
     },
     {
       "category": "speech",
