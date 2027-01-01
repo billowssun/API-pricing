@@ -1,0 +1,8 @@
+/*.js
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+/*.css
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+/models.json
+  Cache-Control: public, max-age=0, must-revalidate
+/eval-data/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
