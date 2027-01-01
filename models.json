@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T19:52:09.396Z",
-  "checkedAt": "2026-12-31T19:52:09.396Z",
+  "updated": "2027-01-01T06:56:52.391Z",
+  "checkedAt": "2027-01-01T06:56:52.391Z",
   "vendors": {
     "tencent": {
       "name": "Tencent",
@@ -8,7 +8,7 @@
     },
     "meta": {
       "name": "Meta",
-      "lastSeen": "2026-12-31T19:52:08.727Z"
+      "lastSeen": "2027-01-01T06:56:51.497Z"
     },
     "amazon": {
       "name": "Amazon Ergo",
@@ -213,8 +213,7 @@
         "gemini flash lite tts"
       ],
       "microsoft|stt": [
-        "mai transcribe",
-        "azure llm speech"
+        "mai transcribe"
       ],
       "qwen|stt": [
         "qwen audio asr flash",
@@ -1122,16 +1121,6 @@
       "unitPrice": 0.00167,
       "unit": "分钟",
       "created": 1796310768
-    },
-    {
-      "category": "speech",
-      "id": "microsoft/azure-llm-speech",
-      "name": "Azure LLM Speech",
-      "provider": "Microsoft",
-      "kind": "stt",
-      "unitPrice": 0.006,
-      "unit": "分钟",
-      "created": 1796172954
     },
     {
       "category": "speech",
