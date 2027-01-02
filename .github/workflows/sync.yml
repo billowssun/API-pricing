@@ -25,6 +25,9 @@ jobs:
           python3 -m venv /tmp/api-pricing-arena
           /tmp/api-pricing-arena/bin/pip install pyarrow==26.0.1
           /tmp/api-pricing-arena/bin/python scripts/sync-arena.py
+      - name: 更新人民币汇率
+        continue-on-error: true
+        run: node scripts/sync-fx.mjs
       - name: 更新模型目录
         continue-on-error: true
         run: node scripts/sync-studio.mjs

@@ -90,6 +90,7 @@
 
   <div class="bar">
     <input type="search" id="q" placeholder="搜索模型，如 claude、flux、veo、eleven" autocomplete="off">
+    <button type="button" class="chip" id="cny" hidden>改看人民币</button>
     <div class="chips" id="chips"></div>
   </div>
 
@@ -112,12 +113,13 @@
 
 <script type="module">
 import { SOURCE, CATEGORIES, selectModels } from './select.js';
+import { buttonText, currency, loadRate, rateNote, toggleCurrency } from './currency.js';
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const dash = '<span class="dim">—</span>';
 const money = v => v == null ? dash
-  : '$' + (v >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(2).replace(/\.?0+$/, '') : String(+v.toPrecision(3)));
+  : currency.sign + ((v *= currency.rate) >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(2).replace(/\.?0+$/, '') : String(+v.toPrecision(3)));
 const tokens = v => !v ? '—' : v >= 1e6 ? +(v / 1e6).toFixed(2) + 'M' : Math.round(v / 1e3) + 'K';
 const date = s => new Date(s * 1000).toISOString().slice(0, 10);
 const from = m => m.from ? '<span class="from">起</span>' : '';
@@ -181,7 +183,8 @@ function renderChrome() {
     `<button class="chip" aria-pressed="${p === state.provider}">${esc(p)}</button>`).join('');
   $('#head').innerHTML = columnsFor(cat).map(c =>
     `<th data-key="${c.key}" class="${c.text ? '' : 'num'} ${c.minor ? 'minor' : ''}">${c.label}${c.unit ? `<small>${c.unit}</small>` : ''}</th>`).join('');
-  $('#note').textContent = NOTES[cat];
+  $('#note').textContent = currency.code === 'cny' ? NOTES[cat].replace(/单位：?美元/g, s => s.replace('美元', '人民币')) + rateNote() : NOTES[cat];
+  $('#cny').textContent = buttonText();
 
   const info = state.info[cat === 'video' ? 'video' : 'main'];
   if (info) {
@@ -240,6 +243,8 @@ $('#tabs').addEventListener('click', e => {
   history.replaceState(null, '', state.cat === 'text' ? location.pathname : '#' + state.cat);
   renderChrome(); render();
 });
+$('#cny').addEventListener('click', () => { toggleCurrency(); renderChrome(); render(); });
+loadRate().then(ok => { if (ok) { $('#cny').hidden = false; renderChrome(); render(); } });
 $('#chips').addEventListener('click', e => {
   if (!e.target.matches('.chip')) return;
   state.provider = e.target.textContent;

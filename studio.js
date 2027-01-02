@@ -1,9 +1,11 @@
 import {BOARDS,joinRows,orderRows,taskCost} from './studio-data.js';
+import {buttonText,currency,loadRate,rateNote,toggleCurrency} from './currency.js';
+let hasRate=false;
 const $=id=>document.getElementById(id);
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n};
 const svg=(tag,attr,txt)=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attr))n.setAttribute(k,v);if(txt!=null)n.textContent=txt;return n};
 const num=(n,d=1)=>n==null?'—':new Intl.NumberFormat('zh-CN',{maximumFractionDigits:d}).format(n);
-const money=x=>x==null?'—':'$'+(x===0?'0':Number(x.toPrecision(4)));
+const money=x=>x==null?'—':currency.sign+(x===0?'0':Number((x*currency.rate).toPrecision(4)));
 const get=async(path)=>{const r=await fetch(path,{signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error(path);return r.json()};
 const buttons=(target,entries,current,cb)=>{const active=document.activeElement,here=target.contains(active),key=active?.dataset?.key;
  target.replaceChildren(...entries.map(([id,name])=>{let b=el('button',null,name);b.type='button';b.dataset.key=id;b.setAttribute('aria-pressed',String(id===current));b.onclick=()=>cb(id);return b}));if(here&&key){[...target.children].find(b=>b.dataset.key===key)?.focus({preventScroll:true})}};
@@ -44,6 +46,7 @@ function renderHeader(){
  else if(first[2]) $('sources').append(el('span','status-error','评测暂不可用，目录仍可查看'));
  if(catalog.date) $('sources').append(source('OpenRouter 报价 '+catalog.date+' ↗','https://openrouter.ai/models'));
  if(!rows.some(r=>valid(r.speed))&&cat()==='text')$('sources').append(el('span',null,'暂无可比速度样本'));
+ if(hasRate){const b=el('button','fx',buttonText());b.type='button';b.onclick=()=>{toggleCurrency();render()};$('sources').append(b);if(rateNote())$('sources').append(el('span',null,rateNote()))}
  if(dataIssue) $('sources').append(el('span','status-error','部分数据未加载'));
  $('budget').hidden=cat()!=='text';$('budget-label').textContent=num(size('input-units'),0)+' 输入 / '+num(size('output-units'),0)+' 输出';
  buttons($('chart-modes'),chartModes(),mode,id=>{mode=id;renderHeader();renderChart()});
@@ -166,4 +169,5 @@ const names=Object.keys(BOARDS).filter(k=>BOARDS[k][2]);const result=await Promi
 catalog=result[0].value??{rows:[]};prices=result[1].value??{};metrics=result[2].value??{rows:{}};dataIssue=result[0].status!=='fulfilled'||result[1].status!=='fulfilled';
 names.forEach((n,i)=>{boards[n]=result[i+3].value});
 if(!catalog.rows?.length&&prices.models){catalog={date:(prices.checkedAt??prices.updated??'').slice(0,10),rows:prices.models.map(m=>({id:m.id,name:m.provider+': '+m.name,out:[m.category==='speech'?(m.kind==='stt'?'transcription':'speech'):m.category],in:[],input:m.input,output:m.output,created:m.created}))}}
+hasRate=await loadRate();
 setTask(task,false);
